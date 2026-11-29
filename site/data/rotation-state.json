@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-11-27",
@@ -285,11 +285,11 @@
       "reason": "Official Advance Articles snapshot reconciled as five research articles; all were previously recommended on 2026-11-21 and are linked rather than duplicated."
     },
     "cr": {
-      "lastAttemptAt": "2026-11-22",
-      "lastCheckedAt": "2026-11-22",
+      "lastAttemptAt": "2026-11-29",
+      "lastCheckedAt": "2026-11-29",
       "status": "completed",
-      "reason": "Official current issue reconciled as five research or review articles with English summaries.",
-      "lastCompletedAt": "2026-11-22",
+      "reason": "Official Volume 53 Issue 8 remained the complete current issue with five research articles; all were previously recommended on 2026-11-22 and are linked rather than duplicated.",
+      "lastCompletedAt": "2026-11-29",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-11-08",
@@ -783,11 +783,11 @@
       "lastRecommendedPublicationDate": "2026-11-11"
     },
     "science": {
-      "lastAttemptAt": "2026-11-11",
-      "status": "blocked",
-      "reason": "Science public directory search did not yield a verifiable, unrecommended social-science original study on 2026-11-11, so no completed cursor was recorded and the configured fallback was used.",
+      "lastAttemptAt": "2026-11-29",
+      "status": "no-new",
+      "reason": "Science latest issue and First Release records did not yield an unused qualifying social-science original research article or review.",
       "lastCompletedAt": null,
-      "lastCheckedAt": "2026-11-11"
+      "lastCheckedAt": "2026-11-29"
     },
     "science-advances": {
       "lastAttemptAt": "2026-11-12",
