@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 7,
+  "layoutVersion": "compact-ideas-v1",
+  "date": "2026-11-30",
+  "title": "Research ideas: reception, influencer visits, platform translation, and workplace AI",
+  "summary": "Two direct Ne Zha reception papers with disclosed tier-4 downgrades, explicit IShowSpeed and X-translation vacancies, two Q1/Q2 workplace-AI papers, one strict preprint, the complete JCMC issue, and an explicit Science Advances vacancy.",
+  "historyPolicy": "exclude-recommended",
+  "journalPolicy": "jcr-q1-q2-then-q3-q4-then-esci-then-other-peer-reviewed",
+  "searchPlatforms": [
+    "Google Scholar",
+    "NBER",
+    "SSRN",
+    "arXiv"
+  ],
+  "themeSearches": [
+    {
+      "topicId": "culture",
+      "platform": "Publisher sites and scholarly indexes",
+      "query": "Ne Zha overseas audience decoding reception cultural discount emotional resonance",
+      "timeRange": "verified through 2026-11-30",
+      "purpose": "Dissertation screening",
+      "status": "two direct peer-reviewed papers; both tier-4 downgrades disclosed"
+    },
+    {
+      "topicId": "ishow-speed",
+      "platform": "Publisher sites, arXiv, SSRN, NBER",
+      "query": "IShowSpeed China visit foreign audience attitudes national image parasocial contact",
+      "timeRange": "verified through 2026-11-30",
+      "purpose": "Foreign-influencer screening",
+      "status": "no unused strict-relevance formal paper or preprint"
+    },
+    {
+      "topicId": "x-translation",
+      "platform": "Publisher sites, arXiv, SSRN, NBER",
+      "query": "X Twitter built-in translation cross-language replies reposts interaction relationships",
+      "timeRange": "verified through 2026-11-30",
+      "purpose": "Platform-translation screening",
+      "status": "no unused strict-relevance formal paper or preprint"
+    },
+    {
+      "topicId": "ai-wellbeing",
+      "platform": "Publisher sites, PubMed, arXiv, SSRN, NBER",
+      "query": "workplace generative AI work well-being job crafting workload stress replacement threat",
+      "timeRange": "verified through 2026-11-30",
+      "purpose": "Workplace AI screening",
+      "status": "two Q1/Q2 formal papers and one separate SSRN working paper"
+    }
+  ],
+  "periodicalChecks": [
+    {
+      "platform": "Oxford Academic",
+      "query": "Journal of Computer-Mediated Communication Volume 31 Issue 6",
+      "timeRange": "checked 2026-11-30",
+      "purpose": "Complete communication-top-journal issue",
+      "status": "complete issue remains two research articles; both displayed with English summaries and linked to prior recommendation dates"
+    },
+    {
+      "platform": "Science Advances and PubMed",
+      "query": "Science Advances Volume 12 Issue 46 social-science research",
+      "timeRange": "checked 2026-11-30",
+      "purpose": "General top-journal rotation",
+      "status": "qualifying relocation study already registered; no unused replacement"
+    }
+  ],
+  "searchNote": "Formal papers were screened in the required Web of Science/JCR order. Both dissertation selections are disclosed tier-4 downgrades because no unused WoS-indexed paper met the same direct mythology-reception threshold. The preprint section remains separate and explicitly identifies work that has not completed journal peer review. English text is a detailed summary based on publisher or repository abstracts unless an open license is stated; no rewritten text is presented as a verbatim original abstract.",
+  "shortfallReason": "IShowSpeed has two vacancies, X translation has two, three preprint topic slots are vacant, and Science Advances has one vacancy after strict relevance and permanent deduplication.",
+  "groups": [
+    {
+      "id": "ishow-speed",
+      "label": "甲亢哥访华",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused formal paper directly examined IShowSpeed or a foreign influencer’s China visit as an intervention affecting foreign audiences’ attitudes toward China, national image, or intergroup contact. Domestic-audience foreign-wanghong studies and generic destination-image work were not substituted."
+    },
+    {
+      "id": "x-translation",
+      "label": "X自动翻译",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused formal study directly tested X/Twitter built-in translation and cross-language replies, reposts, interaction depth, or relationship formation. Translation quality and general language-attitude studies were excluded."
+    },
+    {
+      "id": "ai-wellbeing",
+      "label": "使用AI提升还是降低幸福感",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [
+        {
+          "title": "Associations of managers’ AI literacy with innovative work behavior and work well-being through AI job crafting and psychological needs satisfaction",
+          "titleZh": "Not displayed",
+          "authors": "Yoojin Jun",
+          "year": 2026,
+          "venue": "Scientific Reports, Article in Press",
+          "source": "Springer Nature",
+          "category": "Workplace AI and well-being · direct generative-AI evidence",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "Survey data from 322 managers experienced with generative AI were analyzed with partial least squares structural equation modeling. AI literacy was positively associated with AI job crafting, which was positively associated with satisfaction of autonomy and competence needs. AI literacy, job crafting, and need satisfaction were also positively associated with innovative work behavior and work well-being, with statistically significant indirect associations. The study identifies a resource pathway through learned competence and job redesign, but its cross-sectional self-report design does not establish causal effects.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "Survey data from 322 managers experienced with generative AI were analyzed with partial least squares structural equation modeling. AI literacy was positively associated with AI job crafting, which was positively associated with satisfaction of autonomy and competence needs. AI literacy, job crafting, and need satisfaction were also positively associated with innovative work behavior and work well-being, with statistically significant indirect associations. The study identifies a resource pathway through learned competence and job redesign, but its cross-sectional self-report design does not establish causal effects.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.1038/s41598-026-81207-4",
+          "doi": "https://doi.org/10.1038/s41598-026-81207-4",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "Survey data from 322 managers experienced with generative AI were analyzed with partial least squares structural equation modeling. AI literacy was positively associated with AI job crafting, which was positively associated with satisfaction of autonomy and competence needs. AI literacy, job crafting, and need satisfaction were also positively associated with innovative work behavior and work well-being, with statistically significant indirect associations. The study identifies a resource pathway through learned competence and job redesign, but its cross-sectional self-report design does not establish causal effects.",
+          "abstractSource": "https://doi.org/10.1038/s41598-026-81207-4",
+          "abstractUnavailableReason": "Verbatim republication permission was not confirmed; this is an English summary based on the publisher or authoritative-index abstract.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "journalEdition": "SCIE",
+          "jifQuartile": "JCR Q1 (2025)",
+          "indexSource": "Web of Science edition and stated Journal Citation Reports year, or an explicitly disclosed non-WoS record",
+          "tierNote": "Primary tier: SCIE JCR Q1 (2025).",
+          "publicationDate": "2026-11-17",
+          "publicationDateSource": "Springer Nature article record",
+          "abstractLicense": "CC BY 4.0; publisher abstract summarized"
+        },
+        {
+          "title": "Employee–AI Collaboration and Work Well-Being: The Roles of AI-Related Perceived Organizational Support, Workload, and Leader AI Symbolization",
+          "titleZh": "Not displayed",
+          "authors": "Zhen Liu, Xiying Wang, Shimin Tu, Quanxing Lin, and Meixin Xu",
+          "year": 2026,
+          "venue": "Behavioral Sciences, 16(11), 2081",
+          "source": "MDPI",
+          "category": "Workplace AI and well-being · direct double-edged-pathway evidence",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "A two-wave questionnaire study of 335 employees in China estimates competing pathways from employee–AI collaboration to work well-being. Collaboration was positively associated with both AI-related perceived organizational support and workload: perceived support carried a favorable indirect association with well-being, whereas workload carried an unfavorable one. Leader AI symbolization strengthened the support pathway and weakened the workload pathway. The total association was positive, but reverse-direction checks and the single-source nonexperimental design preclude causal ordering.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "A two-wave questionnaire study of 335 employees in China estimates competing pathways from employee–AI collaboration to work well-being. Collaboration was positively associated with both AI-related perceived organizational support and workload: perceived support carried a favorable indirect association with well-being, whereas workload carried an unfavorable one. Leader AI symbolization strengthened the support pathway and weakened the workload pathway. The total association was positive, but reverse-direction checks and the single-source nonexperimental design preclude causal ordering.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.3390/bs16112081",
+          "doi": "https://doi.org/10.3390/bs16112081",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "A two-wave questionnaire study of 335 employees in China estimates competing pathways from employee–AI collaboration to work well-being. Collaboration was positively associated with both AI-related perceived organizational support and workload: perceived support carried a favorable indirect association with well-being, whereas workload carried an unfavorable one. Leader AI symbolization strengthened the support pathway and weakened the workload pathway. The total association was positive, but reverse-direction checks and the single-source nonexperimental design preclude causal ordering.",
+          "abstractSource": "https://doi.org/10.3390/bs16112081",
+          "abstractUnavailableReason": "Verbatim republication permission was not confirmed; this is an English summary based on the publisher or authoritative-index abstract.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "journalEdition": "SSCI",
+          "jifQuartile": "JCR Q2 (2024)",
+          "indexSource": "Web of Science edition and stated Journal Citation Reports year, or an explicitly disclosed non-WoS record",
+          "tierNote": "Primary tier: SSCI JCR Q2 (2024).",
+          "publicationDate": "2026-11-03",
+          "publicationDateSource": "MDPI version-of-record page",
+          "abstractLicense": "CC BY 4.0; publisher abstract summarized"
+        }
+      ]
+    },
+    {
+      "id": "preprints",
+      "label": "Preprints · arXiv / SSRN / NBER",
+      "target": 4,
+      "sortBy": "topic-publication-date-desc",
+      "papers": [
+        {
+          "title": "When Occupational Generative AI Exposure Becomes Replacement Threat: Worker Appraisal and Strain in Finland, Evidence from the Finnish ISSP 2025 Work Orientations Survey",
+          "titleZh": "Not displayed",
+          "authors": "Samuel Bodunrin, Opeyemi Titus, and Henry Adeyemi Aluko",
+          "year": 2026,
+          "venue": "SSRN working paper, 26 pages",
+          "source": "SSRN",
+          "category": "Preprint · ai-wellbeing · 尚未完成期刊同行评审",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "This working paper links an external ILO occupational generative-AI exposure index to the Finnish ISSP 2025 Work Orientations survey. Among 814 employed respondents, 739 had exact four-digit occupational matches and the fully adjusted analysis included 572 workers in 177 occupations. Greater occupational exposure was associated with stronger replacement worry, but not with affective job insecurity, cognitive job insecurity, or work stress in total-association models. The study separates objective task exposure from worker appraisal and shows that perceived replacement threat, rather than exposure alone, may be the more proximal strain mechanism.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "This working paper links an external ILO occupational generative-AI exposure index to the Finnish ISSP 2025 Work Orientations survey. Among 814 employed respondents, 739 had exact four-digit occupational matches and the fully adjusted analysis included 572 workers in 177 occupations. Greater occupational exposure was associated with stronger replacement worry, but not with affective job insecurity, cognitive job insecurity, or work stress in total-association models. The study separates objective task exposure from worker appraisal and shows that perceived replacement threat, rather than exposure alone, may be the more proximal strain mechanism.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://ssrn.com/abstract=7451460",
+          "doi": "https://doi.org/10.2139/ssrn.7451460",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "This working paper links an external ILO occupational generative-AI exposure index to the Finnish ISSP 2025 Work Orientations survey. Among 814 employed respondents, 739 had exact four-digit occupational matches and the fully adjusted analysis included 572 workers in 177 occupations. Greater occupational exposure was associated with stronger replacement worry, but not with affective job insecurity, cognitive job insecurity, or work stress in total-association models. The study separates objective task exposure from worker appraisal and shows that perceived replacement threat, rather than exposure alone, may be the more proximal strain mechanism.",
+          "abstractSource": "https://ssrn.com/abstract=7451460",
+          "abstractUnavailableReason": "This is an English summary based on the SSRN abstract; it is not presented as the verbatim abstract.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea.",
+          "publicationType": "preprint",
+          "peerReviewed": false,
+          "publicationStatus": "preprint",
+          "publicationDate": "2026-09-12",
+          "publicationDateSource": "SSRN record",
+          "preprintId": "SSRN 7451460",
+          "tierNote": "Preprint/working paper; JCR screening does not apply. 尚未完成期刊同行评审。"
+        }
+      ],
+      "shortfallReason": "Only the workplace-AI topic produced an unused strict-relevance arXiv/SSRN/NBER candidate. The dissertation, IShowSpeed, and X-translation preprint slots remain vacant after cross-version and permanent-history deduplication; generic newer papers were excluded."
+    },
+    {
+      "id": "communication-issue",
+      "label": "传播学顶刊推荐",
+      "target": 0,
+      "sortBy": "issue",
+      "unit": "issue",
+      "collection": {
+        "journalId": "jcmc",
+        "journalName": "Journal of Computer-Mediated Communication",
+        "kind": "issue",
+        "volume": "31",
+        "issue": "6",
+        "title": "Volume 31, Issue 6, November 2026 (In Progress)",
+        "url": "https://academic.oup.com/jcmc/issue/31/6",
+        "checkedAt": "2026-11-30",
+        "complete": true,
+        "toc": [
+          {
+            "title": "The sequential replicant effect in interpersonal sincerity: evidence from AI-mediated apology and gratitude",
+            "url": "https://doi.org/10.1093/jcmc/zmag024",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "recommendedDate": "2026-10-26",
+            "reviewUrl": "https://xiaoxiao-tiger.github.io/culture-research-daily/?date=2026-10-26",
+            "abstractEn": "Across two preregistered, two-wave experiments, cues that artificial intelligence had assisted with apologies or expressions of gratitude consistently reduced perceived sincerity. Making AI mediation salient in an earlier message also increased suspicion of AI use and shaped evaluations of a later message that contained no AI cue, producing a sequential replicant effect."
+          },
+          {
+            "title": "The link between three smartphone school policies and students’ mental health: a growth trajectory approach",
+            "url": "https://doi.org/10.1093/jcmc/zmag025",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "recommendedDate": "2026-10-26",
+            "reviewUrl": "https://xiaoxiao-tiger.github.io/culture-research-daily/?date=2026-10-26",
+            "abstractEn": "Students in three Belgian schools were followed for as many as seven survey waves after the schools adopted different smartphone policies. At baseline, depression and anxiety were highest in the school with a full ban, but trajectories of mental health did not differ significantly across schools. Depressive symptoms increased within both the full-ban school and the school allowing lunchtime use."
+          }
+        ]
+      },
+      "papers": []
+    },
+    {
+      "id": "general-science",
+      "label": "综合顶刊推荐",
+      "target": 1,
+      "sortBy": "publicationDate",
+      "rotationJournalId": "science-advances",
+      "selectedJournalId": "science-advances",
+      "papers": [],
+      "shortfallReason": "The current Science Advances issue was checked in full for social-science research. Its qualifying household-relocation study was already registered on 2026-11-18, and no newer unused social-science article was verified; the slot remains empty rather than duplicating it."
+    }
+  ],
+  "coreTracking": [],
+  "coreTrackingNote": "No new owner-submitted core-paper request was present.",
+  "dissertation": {
+    "title": "从被看见到被接收",
+    "timeRange": "Current and high-relevance peer-reviewed research",
+    "selectionNote": "Both papers directly analyze overseas or international audience reception of Ne Zha 2 and distinguish interpretive barriers from positive emotional or production evaluations. Both are tier-4 downgrades because no unused WoS-indexed direct alternative was verified.",
+    "historyCoverage": "Checked the public index and permanent recommendation registry after the 2026-11-17 reset; inaccessible private notes are outside this coverage.",
+    "selectedPapers": [
+      "https://doi.org/10.47297/ppiivc2026020204",
+      "https://doi.org/10.26855/jhass.2026.07.013"
+    ],
+    "papers": [
+      {
+        "title": "From Cultural Discount to the Co-construction of Meaning: Overseas Audience Decoding of Ne Zha Film Series",
+        "titleZh": "Not displayed",
+        "authors": "Bing Li and Jing Wen",
+        "year": 2026,
+        "venue": "Intelligent Visuals and Communication, 2(2), 34–49",
+        "source": "Porcelain Publishing",
+        "category": "Dissertation · direct overseas-audience decoding evidence",
+        "evidence": "Publisher or authoritative scholarly-index record verified",
+        "takeaway": "Using text mining and semantic analysis of overseas IMDb reviews of Ne Zha (2019) and Ne Zha 2 (2025), this study classifies dominant, negotiated, and oppositional audience decoding. Overseas viewers recognized production quality and emotional expression, while cultural unfamiliarity, geopolitical projection, and disputes about the interpretation of traditional spiritual values produced negotiated or oppositional readings. The paper directly addresses reception of a Chinese mythic character and distinguishes comprehension problems from favorable evaluation, but it does not independently measure character identification or transmission intention.",
+        "theory": "See the linked article.",
+        "data": "See the linked article.",
+        "method": "See the linked article.",
+        "results": "Using text mining and semantic analysis of overseas IMDb reviews of Ne Zha (2019) and Ne Zha 2 (2025), this study classifies dominant, negotiated, and oppositional audience decoding. Overseas viewers recognized production quality and emotional expression, while cultural unfamiliarity, geopolitical projection, and disputes about the interpretation of traditional spiritual values produced negotiated or oppositional readings. The paper directly addresses reception of a Chinese mythic character and distinguishes comprehension problems from favorable evaluation, but it does not independently measure character identification or transmission intention.",
+        "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+        "limitations": "See the linked source for design-specific limitations.",
+        "url": "https://doi.org/10.47297/ppiivc2026020204",
+        "doi": "https://doi.org/10.47297/ppiivc2026020204",
+        "topicIds": [
+          "culture"
+        ],
+        "abstractMode": "summary",
+        "originalAbstract": "",
+        "abstractEn": "Using text mining and semantic analysis of overseas IMDb reviews of Ne Zha (2019) and Ne Zha 2 (2025), this study classifies dominant, negotiated, and oppositional audience decoding. Overseas viewers recognized production quality and emotional expression, while cultural unfamiliarity, geopolitical projection, and disputes about the interpretation of traditional spiritual values produced negotiated or oppositional readings. The paper directly addresses reception of a Chinese mythic character and distinguishes comprehension problems from favorable evaluation, but it does not independently measure character identification or transmission intention.",
+        "abstractSource": "https://doi.org/10.47297/ppiivc2026020204",
+        "abstractUnavailableReason": "Verbatim republication permission was not confirmed; this is an English summary based on the publisher or authoritative-index abstract.",
+        "readingPriority": "normal",
+        "priorityReason": "Strict relevance and quality screening.",
+        "readingUse": "Compact evidence briefing.",
+        "researchConnection": "Relevant to the named research idea.",
+        "publicationType": "journal",
+        "peerReviewed": true,
+        "publicationStatus": "published",
+        "journalEdition": "Other peer-reviewed",
+        "jifQuartile": "No verified JCR quartile",
+        "indexSource": "Web of Science edition and stated Journal Citation Reports year, or an explicitly disclosed non-WoS record",
+        "tierNote": "Downgrade tier 4: other peer-reviewed journal. No unused SSCI/SCIE Q1–Q4 or ESCI article matched the same Chinese-mythology and overseas-audience object; the journal was not represented as JCR-indexed.",
+        "publicationDate": "2026-06-12",
+        "publicationDateSource": "Publisher article record",
+        "abstractLicense": "CC BY 4.0; publisher abstract was used only as evidence for this English summary"
+      },
+      {
+        "title": "A Study on the Cross-cultural Communication of Chinese Animated Films Using Python Text Mining: Insights from International Audience Reviews on Ne Zha 2",
+        "titleZh": "Not displayed",
+        "authors": "Mingyuan Zhao",
+        "year": 2026,
+        "venue": "Journal of Humanities, Arts and Social Science, 10(7), 818–827",
+        "source": "Hill Publishing Group",
+        "category": "Dissertation · direct international-audience reception evidence",
+        "evidence": "Publisher or authoritative scholarly-index record verified",
+        "takeaway": "This study analyzes Chinese- and English-language YouTube comments associated with international promotion of Ne Zha 2, using sentiment analysis, high-frequency term extraction, and semantic co-occurrence networks. It reports that concrete visual symbols can reduce cultural discount and support comprehension and acceptance, while routes to emotional resonance differ across cultural contexts. The evidence is directly relevant to foreign reception and cultural familiarity, although the published abstract does not report the number of comments, sampling window, validation procedure, or separate measures of liking, character identification, and sharing intention.",
+        "theory": "See the linked article.",
+        "data": "See the linked article.",
+        "method": "See the linked article.",
+        "results": "This study analyzes Chinese- and English-language YouTube comments associated with international promotion of Ne Zha 2, using sentiment analysis, high-frequency term extraction, and semantic co-occurrence networks. It reports that concrete visual symbols can reduce cultural discount and support comprehension and acceptance, while routes to emotional resonance differ across cultural contexts. The evidence is directly relevant to foreign reception and cultural familiarity, although the published abstract does not report the number of comments, sampling window, validation procedure, or separate measures of liking, character identification, and sharing intention.",
+        "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+        "limitations": "See the linked source for design-specific limitations.",
+        "url": "https://doi.org/10.26855/jhass.2026.07.013",
+        "doi": "https://doi.org/10.26855/jhass.2026.07.013",
+        "topicIds": [
+          "culture"
+        ],
+        "abstractMode": "summary",
+        "originalAbstract": "",
+        "abstractEn": "This study analyzes Chinese- and English-language YouTube comments associated with international promotion of Ne Zha 2, using sentiment analysis, high-frequency term extraction, and semantic co-occurrence networks. It reports that concrete visual symbols can reduce cultural discount and support comprehension and acceptance, while routes to emotional resonance differ across cultural contexts. The evidence is directly relevant to foreign reception and cultural familiarity, although the published abstract does not report the number of comments, sampling window, validation procedure, or separate measures of liking, character identification, and sharing intention.",
+        "abstractSource": "https://doi.org/10.26855/jhass.2026.07.013",
+        "abstractUnavailableReason": "Verbatim republication permission was not confirmed; this is an English summary based on the publisher or authoritative-index abstract.",
+        "readingPriority": "normal",
+        "priorityReason": "Strict relevance and quality screening.",
+        "readingUse": "Compact evidence briefing.",
+        "researchConnection": "Relevant to the named research idea.",
+        "publicationType": "journal",
+        "peerReviewed": true,
+        "publicationStatus": "published",
+        "journalEdition": "Other peer-reviewed",
+        "jifQuartile": "No verified JCR quartile",
+        "indexSource": "Web of Science edition and stated Journal Citation Reports year, or an explicitly disclosed non-WoS record",
+        "tierNote": "Downgrade tier 4: other peer-reviewed journal. The second slot could not be filled by an unused WoS-indexed article meeting the strict Chinese-mythology reception threshold; database and quartile claims were therefore not inferred.",
+        "publicationDate": "2026-07-30",
+        "publicationDateSource": "Publisher article record",
+        "abstractLicense": "CC BY-NC-ND 4.0; this card uses an English summary rather than modifying the original abstract"
+      }
+    ],
+    "topPapers": [
+      {
+        "doi": "https://doi.org/10.47297/ppiivc2026020204",
+        "reason": "Direct Ne Zha overseas-reception evidence; downgrade and evidence limitations are explicit."
+      },
+      {
+        "doi": "https://doi.org/10.26855/jhass.2026.07.013",
+        "reason": "Direct Ne Zha overseas-reception evidence; downgrade and evidence limitations are explicit."
+      }
+    ]
+  }
+}
