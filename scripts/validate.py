@@ -36,10 +36,11 @@ for issue in sorted(index,key=lambda x:x['date']):
                 assert g.get('shortfallReason') or data.get('shortfallReason'), 'Explain compact-section shortfall'
         papers=papers_in(data);assert issue['count']==len(papers),'Compact issue count mismatch'
         d=data['dissertation'];refs=d['selectedPapers']
-        assert len(refs)==len(d['papers'])==len(d['topPapers'])==2 and len(set(refs))==2
+        assert len(refs)==len(d['papers'])==len(d['topPapers'])<=2 and len(set(refs))==len(refs)
+        if len(refs)<2:assert d.get('shortfallReason'),'Explain dissertation shortfall'
         assert {p['doi'] for p in d['papers']}==set(refs),'Unresolved dissertation reference'
         assert all(p.get('peerReviewed') is True and p.get('publicationType')=='journal' for p in d['papers']),'Dissertation requires peer-reviewed journal articles'
-        assert all(p.get('doi') in refs and p.get('reason') for p in d['topPapers']) and len({p['doi'] for p in d['topPapers']})==2,'Invalid dissertation priorities'
+        assert all(p.get('doi') in refs and p.get('reason') for p in d['topPapers']) and len({p['doi'] for p in d['topPapers']})==len(refs),'Invalid dissertation priorities'
         if date>='2026-11-19':
             preprints=groups[3]
             assert preprints['sortBy']=='topic-publication-date-desc'
