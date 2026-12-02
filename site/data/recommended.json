@@ -2,6 +2,488 @@
   "version": 1,
   "records": [
     {
+      "date": "2026-12-02",
+      "title": "The Fabricated Front: Generative AI and the Opacity of Workplace Performance",
+      "identifiers": [
+        "arxiv:2608.18369",
+        "doi:10.48550/arxiv.2608.18369",
+        "title:thefabricatedfrontgenerativeaiandtheopacityofworkplaceperformance"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Alt-tech everywhere: From fringe platforms to infrastructural condition",
+      "identifiers": [
+        "doi:10.1177/14614448261443291",
+        "title:alttecheverywherefromfringeplatformstoinfrastructuralcondition"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The Great Sysop: Elon Musk, X, and the emergence of platform illiberalism",
+      "identifiers": [
+        "doi:10.1177/14614448261424889",
+        "title:thegreatsysopelonmuskxandtheemergenceofplatformilliberalism"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ports of illiberalism: Cross-platform diffusion of far right,conspiratorial,and reactionary Rumble videos on Facebook",
+      "identifiers": [
+        "doi:10.1177/14614448251405281",
+        "title:portsofilliberalismcrossplatformdiffusionoffarrightconspiratorialandreactionaryrumblevideosonfacebook"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Mirror worlds and misogyny: A mixed-methods analysis of incel discourse across mainstream and alt-tech platforms",
+      "identifiers": [
+        "doi:10.1177/14614448251391737",
+        "title:mirrorworldsandmisogynyamixedmethodsanalysisofinceldiscourseacrossmainstreamandalttechplatforms"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Reappropriating the old platform: Nested alternative practices in Chinese alt-tech spaces",
+      "identifiers": [
+        "doi:10.1177/14614448261424263",
+        "title:reappropriatingtheoldplatformnestedalternativepracticesinchinesealttechspaces"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Conspirative nudge: Visual dynamics,far-right engagement,and alt-tech infrastructures on Telegram during Brazil’s 2022 election day",
+      "identifiers": [
+        "doi:10.1177/14614448251405274",
+        "title:conspirativenudgevisualdynamicsfarrightengagementandalttechinfrastructuresontelegramduringbrazils2022electionday"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "‘Are we going the way of screwtube?’: Alt-tech imaginaries,platform infrastructuralization,and Rumble use during the 2024 US presidential election",
+      "identifiers": [
+        "doi:10.1177/14614448261468207",
+        "title:arewegoingthewayofscrewtubealttechimaginariesplatforminfrastructuralizationandrumbleuseduringthe2024uspresidentialelection"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The fringification of funding: Monetization strategies within the Italian anti-mainstream Telegramsphere",
+      "identifiers": [
+        "doi:10.1177/14614448251391738",
+        "title:thefringificationoffundingmonetizationstrategieswithintheitalianantimainstreamtelegramsphere"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Movement to mass-murder: Understanding online radicalisation in the alt-tech ecosystem through the ‘Passages’ of users from 4chan to 8chan",
+      "identifiers": [
+        "doi:10.1177/14614448261420827",
+        "title:movementtomassmurderunderstandingonlineradicalisationinthealttechecosystemthroughthepassagesofusersfrom4chanto8chan"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "At the backstage of feminised content creation: How influencer marketing agencies and their data practices shape social media work",
+      "identifiers": [
+        "doi:10.1177/14614448251410510",
+        "title:atthebackstageoffeminisedcontentcreationhowinfluencermarketingagenciesandtheirdatapracticesshapesocialmediawork"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Disrupting or invigorating an anti-democratic counterpublic? How highly active commenters engage on RT German’s Facebook page",
+      "identifiers": [
+        "doi:10.1177/14614448251413136",
+        "title:disruptingorinvigoratinganantidemocraticcounterpublichowhighlyactivecommentersengageonrtgermansfacebookpage"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Intergroup contact in virtual reality: The influence of avatar identity,social identity,and contact valence on prejudice",
+      "identifiers": [
+        "doi:10.1177/14614448251411262",
+        "title:intergroupcontactinvirtualrealitytheinfluenceofavataridentitysocialidentityandcontactvalenceonprejudice"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Technological affordances,low-power AI,and climate justice among the Ogiek in Kenya’s Mau forest",
+      "identifiers": [
+        "doi:10.1177/14614448251413711",
+        "title:technologicalaffordanceslowpoweraiandclimatejusticeamongtheogiekinkenyasmauforest"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Toxic speech as political participation: How social media users justify toxicity in political discussions",
+      "identifiers": [
+        "doi:10.1177/14614448251412860",
+        "title:toxicspeechaspoliticalparticipationhowsocialmediausersjustifytoxicityinpoliticaldiscussions"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ubiquitous local community experiences: The impact of People-Nearby Applications on users’ social capital,local involvement,and sense of community",
+      "identifiers": [
+        "doi:10.1177/14614448251413287",
+        "title:ubiquitouslocalcommunityexperiencestheimpactofpeoplenearbyapplicationsonuserssocialcapitallocalinvolvementandsenseofcommunity"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "We had to rely on Instagram: Activist youth in Brazil during the COVID-19 pandemic",
+      "identifiers": [
+        "doi:10.1177/14614448251412349",
+        "title:wehadtorelyoninstagramactivistyouthinbrazilduringthecovid19pandemic"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "From moderation to chaos: Meta’s fact-checking and the battle over truth and free speech",
+      "identifiers": [
+        "doi:10.1177/14614448251413687",
+        "title:frommoderationtochaosmetasfactcheckingandthebattleovertruthandfreespeech"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Smartphone sharing with intimate partners in Australia: Characteristics and implications for cybersecurity",
+      "identifiers": [
+        "doi:10.1177/14614448251414006",
+        "title:smartphonesharingwithintimatepartnersinaustraliacharacteristicsandimplicationsforcybersecurity"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "How does war look like on the European mainstream media Facebook? A large- N comparison of the media Facebook posts covering Ukraine and Gaza in 24 European countries in spring 2024",
+      "identifiers": [
+        "doi:10.1177/14614448251413689",
+        "title:howdoeswarlooklikeontheeuropeanmainstreammediafacebookalargencomparisonofthemediafacebookpostscoveringukraineandgazain24europeancountriesinspring2024"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Israeli teenage returnees narrating trauma on TikTok: Platformed identity after captivity in Gaza",
+      "identifiers": [
+        "doi:10.1177/14614448251415024",
+        "title:israeliteenagereturneesnarratingtraumaontiktokplatformedidentityaftercaptivityingaza"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Social media-fication in the apposphere: Hyperdatafication and the repackaging of personal data",
+      "identifiers": [
+        "doi:10.1177/14614448261416891",
+        "title:socialmediaficationintheappospherehyperdataficationandtherepackagingofpersonaldata"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "From clicktivism to outsourced activism: Spectacle,dual outsourcing,and the connective logic in platform philanthropy",
+      "identifiers": [
+        "doi:10.1177/14614448251413710",
+        "title:fromclicktivismtooutsourcedactivismspectacledualoutsourcingandtheconnectivelogicinplatformphilanthropy"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Leveling up: How users perceive,understand,and experience gamified elements in dating apps and how it shapes their dating scripts",
+      "identifiers": [
+        "doi:10.1177/14614448251413709",
+        "title:levelinguphowusersperceiveunderstandandexperiencegamifiedelementsindatingappsandhowitshapestheirdatingscripts"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Perceived realism in VR as a multifaceted concept: Insights from interviews and focus groups with experts and non-experts",
+      "identifiers": [
+        "doi:10.1177/14614448251413691",
+        "title:perceivedrealisminvrasamultifacetedconceptinsightsfrominterviewsandfocusgroupswithexpertsandnonexperts"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The look of “Aww”: Emotional transcoding in GIF repositories on digital media platforms",
+      "identifiers": [
+        "doi:10.1177/14614448251413708",
+        "title:thelookofawwemotionaltranscodingingifrepositoriesondigitalmediaplatforms"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "‘Put it away! Put it away!’: Negotiating smartphone norms in performing arts",
+      "identifiers": [
+        "doi:10.1177/14614448251410967",
+        "title:putitawayputitawaynegotiatingsmartphonenormsinperformingarts"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Digital leisure or sleep priority? Strategic temporal negotiation of late-night smartphone use in China’s accelerated society",
+      "identifiers": [
+        "doi:10.1177/14614448251410127",
+        "title:digitalleisureorsleepprioritystrategictemporalnegotiationoflatenightsmartphoneuseinchinasacceleratedsociety"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Mapping the moral domain in a modern town hall: Moral foundations’ effects on collective action conditioned by ideology and issue",
+      "identifiers": [
+        "doi:10.1177/14614448251413686",
+        "title:mappingthemoraldomaininamoderntownhallmoralfoundationseffectsoncollectiveactionconditionedbyideologyandissue"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "On the Internet no-one knows you’re not a bot: ‘Botting’ on Reddit as participatory culture",
+      "identifiers": [
+        "doi:10.1177/14614448251409210",
+        "title:ontheinternetnooneknowsyourenotabotbottingonredditasparticipatoryculture"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The extrajudicial digital: Disconnection as a legacy of institutional control",
+      "identifiers": [
+        "doi:10.1177/14614448251383854",
+        "title:theextrajudicialdigitaldisconnectionasalegacyofinstitutionalcontrol"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "What does the news say about Siri,Alexa,and co.? A topic model network analysis of Dutch news messages about virtual assistants between 2011 and 2022",
+      "identifiers": [
+        "doi:10.1177/14614448251413694",
+        "title:whatdoesthenewssayaboutsirialexaandcoatopicmodelnetworkanalysisofdutchnewsmessagesaboutvirtualassistantsbetween2011and2022"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Higher-achieving Norwegian schools show smaller gender gaps and weaker non-cognitive genetic associations with grades",
+      "identifiers": [
+        "doi:10.1038/s41467-026-79919-2",
+        "title:higherachievingnorwegianschoolsshowsmallergendergapsandweakernoncognitivegeneticassociationswithgrades"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Alt-tech everywhere: From fringe platforms to infrastructural condition",
+      "identifiers": [
+        "title:alttecheverywherefromfringeplatformstoinfrastructuralcondition"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The Great Sysop: Elon Musk, X, and the emergence of platform illiberalism",
+      "identifiers": [
+        "title:thegreatsysopelonmuskxandtheemergenceofplatformilliberalism"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ports of illiberalism: Cross-platform diffusion of far right,conspiratorial,and reactionary Rumble videos on Facebook",
+      "identifiers": [
+        "title:portsofilliberalismcrossplatformdiffusionoffarrightconspiratorialandreactionaryrumblevideosonfacebook"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Mirror worlds and misogyny: A mixed-methods analysis of incel discourse across mainstream and alt-tech platforms",
+      "identifiers": [
+        "title:mirrorworldsandmisogynyamixedmethodsanalysisofinceldiscourseacrossmainstreamandalttechplatforms"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Reappropriating the old platform: Nested alternative practices in Chinese alt-tech spaces",
+      "identifiers": [
+        "title:reappropriatingtheoldplatformnestedalternativepracticesinchinesealttechspaces"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Conspirative nudge: Visual dynamics,far-right engagement,and alt-tech infrastructures on Telegram during Brazil’s 2022 election day",
+      "identifiers": [
+        "title:conspirativenudgevisualdynamicsfarrightengagementandalttechinfrastructuresontelegramduringbrazils2022electionday"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "‘Are we going the way of screwtube?’: Alt-tech imaginaries,platform infrastructuralization,and Rumble use during the 2024 US presidential election",
+      "identifiers": [
+        "title:arewegoingthewayofscrewtubealttechimaginariesplatforminfrastructuralizationandrumbleuseduringthe2024uspresidentialelection"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The fringification of funding: Monetization strategies within the Italian anti-mainstream Telegramsphere",
+      "identifiers": [
+        "title:thefringificationoffundingmonetizationstrategieswithintheitalianantimainstreamtelegramsphere"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Movement to mass-murder: Understanding online radicalisation in the alt-tech ecosystem through the ‘Passages’ of users from 4chan to 8chan",
+      "identifiers": [
+        "title:movementtomassmurderunderstandingonlineradicalisationinthealttechecosystemthroughthepassagesofusersfrom4chanto8chan"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "At the backstage of feminised content creation: How influencer marketing agencies and their data practices shape social media work",
+      "identifiers": [
+        "title:atthebackstageoffeminisedcontentcreationhowinfluencermarketingagenciesandtheirdatapracticesshapesocialmediawork"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Disrupting or invigorating an anti-democratic counterpublic? How highly active commenters engage on RT German’s Facebook page",
+      "identifiers": [
+        "title:disruptingorinvigoratinganantidemocraticcounterpublichowhighlyactivecommentersengageonrtgermansfacebookpage"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Intergroup contact in virtual reality: The influence of avatar identity,social identity,and contact valence on prejudice",
+      "identifiers": [
+        "title:intergroupcontactinvirtualrealitytheinfluenceofavataridentitysocialidentityandcontactvalenceonprejudice"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Technological affordances,low-power AI,and climate justice among the Ogiek in Kenya’s Mau forest",
+      "identifiers": [
+        "title:technologicalaffordanceslowpoweraiandclimatejusticeamongtheogiekinkenyasmauforest"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Toxic speech as political participation: How social media users justify toxicity in political discussions",
+      "identifiers": [
+        "title:toxicspeechaspoliticalparticipationhowsocialmediausersjustifytoxicityinpoliticaldiscussions"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ubiquitous local community experiences: The impact of People-Nearby Applications on users’ social capital,local involvement,and sense of community",
+      "identifiers": [
+        "title:ubiquitouslocalcommunityexperiencestheimpactofpeoplenearbyapplicationsonuserssocialcapitallocalinvolvementandsenseofcommunity"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "We had to rely on Instagram: Activist youth in Brazil during the COVID-19 pandemic",
+      "identifiers": [
+        "title:wehadtorelyoninstagramactivistyouthinbrazilduringthecovid19pandemic"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "From moderation to chaos: Meta’s fact-checking and the battle over truth and free speech",
+      "identifiers": [
+        "title:frommoderationtochaosmetasfactcheckingandthebattleovertruthandfreespeech"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Smartphone sharing with intimate partners in Australia: Characteristics and implications for cybersecurity",
+      "identifiers": [
+        "title:smartphonesharingwithintimatepartnersinaustraliacharacteristicsandimplicationsforcybersecurity"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "How does war look like on the European mainstream media Facebook? A large- N comparison of the media Facebook posts covering Ukraine and Gaza in 24 European countries in spring 2024",
+      "identifiers": [
+        "title:howdoeswarlooklikeontheeuropeanmainstreammediafacebookalargencomparisonofthemediafacebookpostscoveringukraineandgazain24europeancountriesinspring2024"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Israeli teenage returnees narrating trauma on TikTok: Platformed identity after captivity in Gaza",
+      "identifiers": [
+        "title:israeliteenagereturneesnarratingtraumaontiktokplatformedidentityaftercaptivityingaza"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Social media-fication in the apposphere: Hyperdatafication and the repackaging of personal data",
+      "identifiers": [
+        "title:socialmediaficationintheappospherehyperdataficationandtherepackagingofpersonaldata"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "From clicktivism to outsourced activism: Spectacle,dual outsourcing,and the connective logic in platform philanthropy",
+      "identifiers": [
+        "title:fromclicktivismtooutsourcedactivismspectacledualoutsourcingandtheconnectivelogicinplatformphilanthropy"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Leveling up: How users perceive,understand,and experience gamified elements in dating apps and how it shapes their dating scripts",
+      "identifiers": [
+        "title:levelinguphowusersperceiveunderstandandexperiencegamifiedelementsindatingappsandhowitshapestheirdatingscripts"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Perceived realism in VR as a multifaceted concept: Insights from interviews and focus groups with experts and non-experts",
+      "identifiers": [
+        "title:perceivedrealisminvrasamultifacetedconceptinsightsfrominterviewsandfocusgroupswithexpertsandnonexperts"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The look of “Aww”: Emotional transcoding in GIF repositories on digital media platforms",
+      "identifiers": [
+        "title:thelookofawwemotionaltranscodingingifrepositoriesondigitalmediaplatforms"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "‘Put it away! Put it away!’: Negotiating smartphone norms in performing arts",
+      "identifiers": [
+        "title:putitawayputitawaynegotiatingsmartphonenormsinperformingarts"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Digital leisure or sleep priority? Strategic temporal negotiation of late-night smartphone use in China’s accelerated society",
+      "identifiers": [
+        "title:digitalleisureorsleepprioritystrategictemporalnegotiationoflatenightsmartphoneuseinchinasacceleratedsociety"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Mapping the moral domain in a modern town hall: Moral foundations’ effects on collective action conditioned by ideology and issue",
+      "identifiers": [
+        "title:mappingthemoraldomaininamoderntownhallmoralfoundationseffectsoncollectiveactionconditionedbyideologyandissue"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "On the Internet no-one knows you’re not a bot: ‘Botting’ on Reddit as participatory culture",
+      "identifiers": [
+        "title:ontheinternetnooneknowsyourenotabotbottingonredditasparticipatoryculture"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The extrajudicial digital: Disconnection as a legacy of institutional control",
+      "identifiers": [
+        "title:theextrajudicialdigitaldisconnectionasalegacyofinstitutionalcontrol"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "What does the news say about Siri,Alexa,and co.? A topic model network analysis of Dutch news messages about virtual assistants between 2011 and 2022",
+      "identifiers": [
+        "title:whatdoesthenewssayaboutsirialexaandcoatopicmodelnetworkanalysisofdutchnewsmessagesaboutvirtualassistantsbetween2011and2022"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "Trust, empowerment, and anxiety in the GenAI-enabled workplace: How generative AI in human resource management shapes employee outcomes in an emerging economy",
       "identifiers": [

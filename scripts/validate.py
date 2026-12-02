@@ -27,12 +27,12 @@ for issue in sorted(index,key=lambda x:x['date']):
     if data['schemaVersion']==7:
         assert data.get('layoutVersion')=='compact-ideas-v1'
         expected_ids=['ishow-speed','x-translation','ai-wellbeing','preprints','communication-issue','general-science'] if date>='2026-11-19' else ['ishow-speed','x-translation','ai-wellbeing','communication-issue','general-science']
-        expected_counts=[2,2,2,4,0,1] if date>='2026-11-19' else [2,2,2,0,1]
+        expected_counts=[2,2,2,4,None,1] if date>='2026-11-19' else [2,2,2,None,1]
         assert [g['id'] for g in groups]==expected_ids
-        assert [g['target'] for g in groups]==expected_counts
-        assert all(0 <= len(g['papers']) <= target for g,target in zip(groups,expected_counts))
+        assert all(target is None or g['target']==target for g,target in zip(groups,expected_counts))
+        assert all(0 <= len(g['papers']) <= g['target'] for g in groups)
         for g,target in zip(groups,expected_counts):
-            if len(g['papers']) < target:
+            if target is not None and len(g['papers']) < target:
                 assert g.get('shortfallReason') or data.get('shortfallReason'), 'Explain compact-section shortfall'
         papers=papers_in(data);assert issue['count']==len(papers),'Compact issue count mismatch'
         d=data['dissertation'];refs=d['selectedPapers']

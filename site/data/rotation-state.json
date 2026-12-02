@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-11-27",
@@ -574,11 +574,11 @@
       ]
     },
     "nms": {
-      "lastAttemptAt": "2026-11-25",
-      "lastCheckedAt": "2026-11-25",
+      "lastAttemptAt": "2026-12-02",
+      "lastCheckedAt": "2026-12-02",
       "status": "completed",
-      "reason": "Official current issue remains Volume 28 Issue 11; all 33 research articles were reconciled with English summaries and were already recommended on 2026-11-18.",
-      "lastCompletedAt": "2026-11-25",
+      "reason": "Verified the complete December 2026 issue with 31 research articles, DOI links, and English summaries.",
+      "lastCompletedAt": "2026-12-02",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-11-11",
@@ -810,14 +810,14 @@
       "reason": "Official Scientific Data listing yielded an unrecommended social-policy Data Descriptor published 2026-11-28."
     },
     "nature-communications": {
-      "lastAttemptAt": "2026-11-26",
+      "lastAttemptAt": "2026-12-02",
       "status": "completed",
-      "lastCompletedAt": "2026-11-26",
-      "lastCheckedAt": "2026-11-26",
-      "lastRecommendedDoi": "https://doi.org/10.1038/s41467-026-79292-0",
-      "publicationDate": "2026-11-25",
+      "lastCompletedAt": "2026-12-02",
+      "lastCheckedAt": "2026-12-02",
+      "lastRecommendedDoi": "10.1038/s41467-026-79919-2",
+      "publicationDate": "2026-11-28",
       "socialScienceAssessment": "confirmed",
-      "reason": "Official Nature Communications listing yielded an unrecommended social-psychology study using experimental and ecological momentary assessment data."
+      "reason": "Official social-sciences listing yielded an unrecommended education-inequality article."
     }
   }
 }
