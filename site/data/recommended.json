@@ -2,6 +2,120 @@
   "version": 1,
   "records": [
     {
+      "date": "2026-12-03",
+      "title": "Are We Automating the Joy Out of Work? Designing AI to Augment Work, Not Meaning",
+      "identifiers": [
+        "doi:10.1145/3772318.3791845",
+        "title:areweautomatingthejoyoutofworkdesigningaitoaugmentworknotmeaning"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Movies",
+      "identifiers": [
+        "doi:10.3386/w32220",
+        "title:movies"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Breadth vs. Depth: Impacts of Limited and Unlimited Access to Machine Translation in a Global Field Experiment",
+      "identifiers": [
+        "doi:10.2139/ssrn.5314879",
+        "title:breadthvsdepthimpactsoflimitedandunlimitedaccesstomachinetranslationinaglobalfieldexperiment"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
+      "identifiers": [
+        "doi:10.1177/20563051261502615",
+        "title:correctnesscostscredibilitytheemotionalloopinaipoweredfactchecking"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+      "identifiers": [
+        "doi:10.1177/20563051261467816",
+        "title:digitalmigrationandcrossculturaladaptationcattaxcultureasabridgefortiktokrefugeesonrednote"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+      "identifiers": [
+        "doi:10.1177/20563051261505590",
+        "title:managingvisibilityinthegrayzonequasivisibilityandtherelationalpracticeofalgorithmicresistance"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe",
+      "identifiers": [
+        "doi:10.1177/20563051261498067",
+        "title:scriptedintimacyconstructinghumanaiintimacyonthechineseroleplayplatformxingye"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Virtual Reality Live-Streaming in China: Mandated Social Presence and Civilised Body",
+      "identifiers": [
+        "doi:10.1177/20563051261508912",
+        "title:virtualrealitylivestreaminginchinamandatedsocialpresenceandcivilisedbody"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Toxicity in Context: Community Toxicity,Partisan Identity,and Political Engagement on Reddit",
+      "identifiers": [
+        "doi:10.1177/20563051261510450",
+        "title:toxicityincontextcommunitytoxicitypartisanidentityandpoliticalengagementonreddit"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
+      "identifiers": [
+        "title:correctnesscostscredibilitytheemotionalloopinaipoweredfactchecking"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+      "identifiers": [
+        "title:digitalmigrationandcrossculturaladaptationcattaxcultureasabridgefortiktokrefugeesonrednote"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+      "identifiers": [
+        "title:managingvisibilityinthegrayzonequasivisibilityandtherelationalpracticeofalgorithmicresistance"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe",
+      "identifiers": [
+        "title:scriptedintimacyconstructinghumanaiintimacyonthechineseroleplayplatformxingye"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Virtual Reality Live-Streaming in China: Mandated Social Presence and Civilised Body",
+      "identifiers": [
+        "title:virtualrealitylivestreaminginchinamandatedsocialpresenceandcivilisedbody"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Toxicity in Context: Community Toxicity,Partisan Identity,and Political Engagement on Reddit",
+      "identifiers": [
+        "title:toxicityincontextcommunitytoxicitypartisanidentityandpoliticalengagementonreddit"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "title": "The Fabricated Front: Generative AI and the Opacity of Workplace Performance",
       "identifiers": [

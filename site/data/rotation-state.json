@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-11-27",
@@ -644,10 +644,10 @@
       }
     },
     "sms": {
-      "lastAttemptAt": "2026-11-26",
-      "lastCheckedAt": "2026-11-26",
+      "lastAttemptAt": "2026-12-03",
+      "lastCheckedAt": "2026-12-03",
       "status": "completed",
-      "lastCompletedAt": "2026-11-26",
+      "lastCompletedAt": "2026-12-03",
       "onlineSnapshots": [],
       "completedIssues": [
         {
@@ -757,19 +757,19 @@
           ]
         }
       ],
-      "reason": "Official current issue remains Volume 12 Issue 4; all 11 research articles were reconciled with English summaries and linked to prior recommendation dates."
+      "reason": "Verified the current 14-research-article issue; six newly reconciled articles have DOI links and English summaries."
     }
   },
   "general": {
     "pnas": {
-      "lastAttemptAt": "2026-11-27",
-      "status": "completed",
+      "lastAttemptAt": "2026-12-03",
+      "status": "checked-no-new",
       "lastCompletedAt": "2026-11-27",
-      "lastCheckedAt": "2026-11-27",
+      "lastCheckedAt": "2026-12-03",
       "lastRecommendedDoi": "https://doi.org/10.1073/pnas.2518033123",
       "publicationDate": "2026-11-23",
       "socialScienceAssessment": "confirmed",
-      "reason": "PNAS and PubMed records yielded an unrecommended social-media governance synthesis on community moderation."
+      "reason": "No verified social-science research article newer than the last selected 2026-11-23 publication."
     },
     "nature": {
       "lastAttemptAt": "2026-11-28",
