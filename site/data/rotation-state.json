@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "communication": {
     "joc": {
-      "lastAttemptAt": "2026-11-27",
-      "lastCheckedAt": "2026-11-27",
+      "lastAttemptAt": "2026-12-04",
+      "lastCheckedAt": "2026-12-04",
       "status": "completed",
-      "lastCompletedAt": "2026-11-27",
+      "lastCompletedAt": "2026-12-04",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-10-16",
@@ -166,9 +166,23 @@
             "https://doi.org/10.1093/joc/jqag015",
             "https://doi.org/10.1093/joc/jqag013"
           ]
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "url": "https://academic.oup.com/joc/issue/76/6",
+          "title": "Volume 76, Issue 6, December 2026",
+          "complete": true,
+          "dois": [
+            "https://doi.org/10.1093/joc/jqag017",
+            "https://doi.org/10.1093/joc/jqag016",
+            "https://doi.org/10.1093/joc/jqag013",
+            "https://doi.org/10.1093/joc/jqag015",
+            "https://doi.org/10.1093/joc/jqag014",
+            "https://doi.org/10.1093/joc/jqag019"
+          ]
         }
       ],
-      "reason": "Official Volume 76 Issue 5 reconciled as five original articles with English summaries; reintroduced after the 2026-11-17 public-history reset."
+      "reason": "Official Volume 76 Issue 6 reconciled as one Presidential Address, four Original Articles, one Forum item, and front matter; substantive articles retain English summaries and prior links."
     },
     "hcr": {
       "lastCheckedAt": "2026-11-28",
@@ -772,14 +786,14 @@
       "reason": "No verified social-science research article newer than the last selected 2026-11-23 publication."
     },
     "nature": {
-      "lastAttemptAt": "2026-11-28",
-      "status": "no-new",
-      "lastCompletedAt": "2026-11-16",
-      "lastCheckedAt": "2026-11-28",
-      "lastRecommendedDoi": "https://doi.org/10.1038/s41586-026-11232-w",
-      "publicationDate": "2026-11-11",
-      "socialScienceAssessment": "confirmed",
-      "reason": "Latest socially relevant Nature candidates found in the rotation were already in the post-reset permanent history; no unused article passed strict screening.",
+      "lastAttemptAt": "2026-12-04",
+      "status": "completed",
+      "lastCompletedAt": "2026-12-04",
+      "lastCheckedAt": "2026-12-04",
+      "lastRecommendedDoi": "10.1038/s41586-026-11193-0",
+      "publicationDate": "2026-12-02",
+      "socialScienceAssessment": "uncertain",
+      "reason": "Official Nature social-sciences listing yielded an unrecommended archaeology and population-history Article using ancient genomics; disciplinary uncertainty is displayed.",
       "lastRecommendedPublicationDate": "2026-11-11"
     },
     "science": {
