@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 7,
+  "layoutVersion": "compact-ideas-v1",
+  "date": "2026-12-05",
+  "title": "Research ideas: reception, influencer visits, platform translation, and workplace AI",
+  "summary": "One SSCI Q1 workplace-AI article, one workplace-AI SSRN paper, and two new Human Communication Research Advance Access articles; strict vacancies remain unfilled.",
+  "historyPolicy": "exclude-recommended",
+  "journalPolicy": "jcr-q1-q2-then-q3-q4-then-esci-then-other-peer-reviewed",
+  "searchPlatforms": [
+    "Google Scholar",
+    "NBER",
+    "SSRN",
+    "arXiv"
+  ],
+  "themeSearches": [
+    {
+      "topicId": "culture",
+      "platform": "Publisher sites, scholarly indexes, arXiv, SSRN, NBER",
+      "query": "Chinese mythology foreign audience reception identification values character analogy",
+      "timeRange": "verified through 2026-12-05",
+      "purpose": "Dissertation screening",
+      "status": "direct candidates found were already registered; no unused qualifying formal article or preprint"
+    },
+    {
+      "topicId": "ishow-speed",
+      "platform": "Publisher sites, scholarly indexes, arXiv, SSRN, NBER",
+      "query": "IShowSpeed China tour foreign audience attitudes national image mediated intergroup contact",
+      "timeRange": "verified through 2026-12-05",
+      "purpose": "Foreign-influencer screening",
+      "status": "direct candidates already registered; no unused qualifying formal article or preprint"
+    },
+    {
+      "topicId": "x-translation",
+      "platform": "Publisher sites, scholarly indexes, arXiv, SSRN, NBER",
+      "query": "X Twitter built-in auto-translation cross-language replies reposts relationship formation",
+      "timeRange": "verified through 2026-12-05",
+      "purpose": "Platform-translation screening",
+      "status": "no unused direct formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ai-wellbeing",
+      "platform": "Publisher sites, scholarly indexes, arXiv, SSRN, NBER",
+      "query": "workplace generative AI employee wellbeing burnout identity threat self-efficacy",
+      "timeRange": "verified through 2026-12-05",
+      "purpose": "Workplace-AI screening",
+      "status": "one unused SSCI Q1 formal article and one unused SSRN working paper selected"
+    }
+  ],
+  "periodicalChecks": [
+    {
+      "platform": "Oxford Academic official Advance Access",
+      "query": "Human Communication Research Advance Access",
+      "timeRange": "checked 2026-12-05",
+      "purpose": "Complete communication-top-journal online collection",
+      "status": "complete seven-article snapshot; two articles published 1 and 3 December are new, five earlier articles link to prior recommendations"
+    },
+    {
+      "platform": "Science official journal records and fresh web index",
+      "query": "Science latest issue and First Release social-science research",
+      "timeRange": "checked 2026-12-05",
+      "purpose": "General top-journal rotation",
+      "status": "no newly verified unrecommended qualifying social-science article"
+    }
+  ],
+  "verificationLog": [
+    {
+      "title": "Stress and self-efficacy under artificial intelligence disruption: A mixed-methods study on the usage of artificial intelligence among Finnish workers",
+      "identity": "10.1177/14614448261488700",
+      "status": "verified",
+      "source": "https://doi.org/10.1177/14614448261488700"
+    },
+    {
+      "title": "Human-Centered Conversational AI: Effects of Anthropomorphism and Conversational Intelligence on User Well-Being",
+      "identity": "7437701",
+      "status": "verified",
+      "source": "https://ssrn.com/abstract=7437701"
+    },
+    {
+      "title": "Divergent outlooks: how social optimism relates to news consumption",
+      "identity": "10.1093/hcr/hqag005",
+      "status": "verified",
+      "source": "https://doi.org/10.1093/hcr/hqag005"
+    },
+    {
+      "title": "Platform ownership change and the heterogeneous responses of peer production contributors with different orientations",
+      "identity": "10.1093/hcr/hqag010",
+      "status": "verified",
+      "source": "https://doi.org/10.1093/hcr/hqag010"
+    }
+  ],
+  "searchNote": "Formal papers were screened under the required SSCI/SCIE JCR hierarchy and checked against the reset-era permanent registry. The New Media & Society article and both Human Communication Research articles are Tier 1 SSCI JCR Q1. The SSRN manuscript is displayed separately and is not treated as peer-reviewed evidence. Publisher abstracts were paraphrased unless a reusable CC BY licence was verified.",
+  "shortfallReason": "Both dissertation slots, both IShowSpeed slots, both X-translation slots, one workplace-AI slot, three preprint slots, and the Science slot remain vacant after strict relevance, quality, and permanent-history screening.",
+  "groups": [
+    {
+      "id": "ishow-speed",
+      "label": "甲亢哥访华",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "Direct IShowSpeed China-tour studies located today were already registered. No unused SSCI/SCIE JCR Q1-Q4 article directly tested foreign-audience attitude change, national image, or mediated contact."
+    },
+    {
+      "id": "x-translation",
+      "label": "X自动翻译",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused peer-reviewed article directly tested X's built-in automatic translation and cross-language replies, reposts, interaction depth, or relationship formation. Translation-quality studies were excluded."
+    },
+    {
+      "id": "ai-wellbeing",
+      "label": "使用AI提升还是降低幸福感",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [
+        {
+          "title": "Stress and self-efficacy under artificial intelligence disruption: A mixed-methods study on the usage of artificial intelligence among Finnish workers",
+          "titleZh": "Not displayed",
+          "authors": "Atte Oksanen, Teo Keipi, Moona Heiskari, and Iina Savolainen",
+          "year": 2026,
+          "venue": "New Media & Society, OnlineFirst",
+          "source": "SAGE Journals",
+          "category": "Formal article · direct workplace-AI evidence · SSCI JCR Q1",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "Rapid workplace integration of artificial intelligence (AI) is reshaping work practices and challenging employees’ self-efficacy and well-being. This mixed-methods study examines these experiences using national survey data (N = 2109) and qualitative interviews (N = 54) with Finnish workers. Frequent AI use, AI-induced identity threat, and organizational AI deployment are associated with higher AI strain, whereas AI self-efficacy relates to frequent use, positive AI attitudes, and subjective well-being. Identity threat moderated several of these associations, highlighting the role of professional identity in AI-related experiences. Analysis drawing on Greimas’ semiotic modalities (must, can, know, and want) explains how these patterns are interpreted and negotiated in practice, revealing tensions between perceived self-efficacy and pressures to integrate AI. AI use was often described as voluntary. However, participants anticipated increasing competence demands and responsibility. The findings emphasize the need for organizational strategies that address identity-related challenges and support employee well-being in AI-driven work transformations.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "Rapid workplace integration of artificial intelligence (AI) is reshaping work practices and challenging employees’ self-efficacy and well-being. This mixed-methods study examines these experiences using national survey data (N = 2109) and qualitative interviews (N = 54) with Finnish workers. Frequent AI use, AI-induced identity threat, and organizational AI deployment are associated with higher AI strain, whereas AI self-efficacy relates to frequent use, positive AI attitudes, and subjective well-being. Identity threat moderated several of these associations, highlighting the role of professional identity in AI-related experiences. Analysis drawing on Greimas’ semiotic modalities (must, can, know, and want) explains how these patterns are interpreted and negotiated in practice, revealing tensions between perceived self-efficacy and pressures to integrate AI. AI use was often described as voluntary. However, participants anticipated increasing competence demands and responsibility. The findings emphasize the need for organizational strategies that address identity-related challenges and support employee well-being in AI-driven work transformations.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.1177/14614448261488700",
+          "doi": "10.1177/14614448261488700",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "full",
+          "originalAbstract": "Rapid workplace integration of artificial intelligence (AI) is reshaping work practices and challenging employees’ self-efficacy and well-being. This mixed-methods study examines these experiences using national survey data (N = 2109) and qualitative interviews (N = 54) with Finnish workers. Frequent AI use, AI-induced identity threat, and organizational AI deployment are associated with higher AI strain, whereas AI self-efficacy relates to frequent use, positive AI attitudes, and subjective well-being. Identity threat moderated several of these associations, highlighting the role of professional identity in AI-related experiences. Analysis drawing on Greimas’ semiotic modalities (must, can, know, and want) explains how these patterns are interpreted and negotiated in practice, revealing tensions between perceived self-efficacy and pressures to integrate AI. AI use was often described as voluntary. However, participants anticipated increasing competence demands and responsibility. The findings emphasize the need for organizational strategies that address identity-related challenges and support employee well-being in AI-driven work transformations.",
+          "abstractEn": "Rapid workplace integration of artificial intelligence (AI) is reshaping work practices and challenging employees’ self-efficacy and well-being. This mixed-methods study examines these experiences using national survey data (N = 2109) and qualitative interviews (N = 54) with Finnish workers. Frequent AI use, AI-induced identity threat, and organizational AI deployment are associated with higher AI strain, whereas AI self-efficacy relates to frequent use, positive AI attitudes, and subjective well-being. Identity threat moderated several of these associations, highlighting the role of professional identity in AI-related experiences. Analysis drawing on Greimas’ semiotic modalities (must, can, know, and want) explains how these patterns are interpreted and negotiated in practice, revealing tensions between perceived self-efficacy and pressures to integrate AI. AI use was often described as voluntary. However, participants anticipated increasing competence demands and responsibility. The findings emphasize the need for organizational strategies that address identity-related challenges and support employee well-being in AI-driven work transformations.",
+          "abstractSource": "https://doi.org/10.1177/14614448261488700",
+          "abstractUnavailableReason": "",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea or journal rotation.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "publicationDate": "2026-10-15",
+          "publicationDateSource": "SAGE article page and Tampere University research portal",
+          "journalEdition": "SSCI",
+          "jifQuartile": "Q1",
+          "indexSource": "Configured JCR journal list supplied by the user",
+          "quartileSource": "Configured JCR journal list supplied by the user; metric year not inferred",
+          "abstractLicense": "CC BY; final published version and licence verified in the Tampere University research portal.",
+          "tierNote": "Tier 1: SSCI JCR Q1; no downgrade used."
+        }
+      ],
+      "shortfallReason": "One direct SSCI JCR Q1 article passed screening. A second unused direct article with independently verified Web of Science edition and JCR quartile was not found, so the slot remains vacant."
+    },
+    {
+      "id": "preprints",
+      "label": "Preprints · arXiv / SSRN / NBER",
+      "target": 4,
+      "sortBy": "topic-publication-date-desc",
+      "papers": [
+        {
+          "title": "Human-Centered Conversational AI: Effects of Anthropomorphism and Conversational Intelligence on User Well-Being",
+          "titleZh": "Not displayed",
+          "authors": "Bao Lam Quoc, Tham Thi Hong Trinh, Thuy Thanh Thi Le, Huyen Thu Le Nguyen, Vy Phan Khanh Tran, and Quynh Phuong Pham",
+          "year": 2026,
+          "venue": "SSRN Working Paper 7437701",
+          "source": "SSRN",
+          "category": "Preprint · workplace AI and well-being · not peer reviewed",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "This working paper studies how anthropomorphism in enterprise conversational AI relates to employees’ psychological well-being through self-disclosure, with conversational intelligence treated as a boundary condition. Data from 624 employees are analyzed using partial least squares structural equation modeling and an artificial neural network. The reported results link anthropomorphic cues to greater self-disclosure and higher psychological well-being, while indicating that the benefit depends on the quality of the interaction rather than anthropomorphism alone. The design is directly situated in enterprise information systems, but the manuscript has not completed journal peer review.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "This working paper studies how anthropomorphism in enterprise conversational AI relates to employees’ psychological well-being through self-disclosure, with conversational intelligence treated as a boundary condition. Data from 624 employees are analyzed using partial least squares structural equation modeling and an artificial neural network. The reported results link anthropomorphic cues to greater self-disclosure and higher psychological well-being, while indicating that the benefit depends on the quality of the interaction rather than anthropomorphism alone. The design is directly situated in enterprise information systems, but the manuscript has not completed journal peer review.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://ssrn.com/abstract=7437701",
+          "doi": "",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "This working paper studies how anthropomorphism in enterprise conversational AI relates to employees’ psychological well-being through self-disclosure, with conversational intelligence treated as a boundary condition. Data from 624 employees are analyzed using partial least squares structural equation modeling and an artificial neural network. The reported results link anthropomorphic cues to greater self-disclosure and higher psychological well-being, while indicating that the benefit depends on the quality of the interaction rather than anthropomorphism alone. The design is directly situated in enterprise information systems, but the manuscript has not completed journal peer review.",
+          "abstractSource": "https://ssrn.com/abstract=7437701",
+          "abstractUnavailableReason": "English summary based on the publisher or repository abstract; no verbatim republication is claimed.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea or journal rotation.",
+          "publicationType": "preprint",
+          "peerReviewed": false,
+          "publicationStatus": "working-paper",
+          "publicationDate": "2026-09-09",
+          "publicationDateSource": "SSRN record; first posted 2026-09-09",
+          "ssrnId": "7437701",
+          "tierNote": "Direct enterprise-AI mechanism; journal peer review not completed."
+        }
+      ],
+      "shortfallReason": "One unused workplace-AI SSRN paper passed the strict relevance threshold. No unused strict-relevance arXiv, SSRN, or NBER manuscript was verified for the dissertation, IShowSpeed, or X built-in translation topics."
+    },
+    {
+      "id": "communication-issue",
+      "label": "传播学顶刊推荐",
+      "target": 2,
+      "sortBy": "issue",
+      "unit": "issue",
+      "collection": {
+        "journalId": "hcr",
+        "journalName": "Human Communication Research",
+        "kind": "online-first",
+        "title": "Advance Access snapshot checked 5 December 2026",
+        "url": "https://academic.oup.com/hcr/advance-articles",
+        "checkedAt": "2026-12-05",
+        "complete": true,
+        "toc": [
+          {
+            "title": "Divergent outlooks: how social optimism relates to news consumption",
+            "url": "https://doi.org/10.1093/hcr/hqag005",
+            "doi": "10.1093/hcr/hqag005",
+            "articleType": "Research Article",
+            "status": "new",
+            "abstractEn": "Panel surveys conducted during the 2022 French presidential election and the Israel–Hamas war are analyzed with multilevel growth models to relate overall and outlet-specific news exposure to levels and trajectories of social optimism. Overall news exposure is not associated with lower optimism. Mainstream and right-wing alternative television use show opposing associations that correspond to the outlets’ alignment with governing power, and war-related projections in Israel diverge over time. The study treats news use as politically contingent rather than uniformly optimism-reducing.",
+            "abstractSource": "https://doi.org/10.1093/hcr/hqag005"
+          },
+          {
+            "title": "Platform ownership change and the heterogeneous responses of peer production contributors with different orientations",
+            "url": "https://doi.org/10.1093/hcr/hqag010",
+            "doi": "10.1093/hcr/hqag010",
+            "articleType": "Research Article",
+            "status": "new",
+            "abstractEn": "Using Microsoft’s acquisition of GitHub as a quasi-experimental normative shock, the study follows more than 120,000 active contributors and over 200 million activities. Engagement declines after the ownership change, but the shift is heterogeneous: intrinsically oriented contributors show a steeper decline, whereas extrinsically oriented contributors respond less strongly. The results connect platform-level ownership and norm changes with contributor orientations and the resilience of peer-production communities.",
+            "abstractSource": "https://doi.org/10.1093/hcr/hqag010"
+          },
+          {
+            "title": "At what cost? Unintended lateral effects of persuasive messages linking liked and disliked concepts",
+            "url": "https://doi.org/10.1093/hcr/hqag006",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "An experiment with 1,002 participants tests persuasive messages that connect negatively evaluated flies with positively evaluated pollinators and butterflies. The linkage improves the targeted attitude toward flies but produces negative lateral change in attitudes toward the liked concepts. The authors interpret the pattern as a possible consequence of resolving cognitive inconsistency and argue that campaign design should evaluate effects beyond the focal attitude.",
+            "abstractSource": "https://academic.oup.com/hcr/advance-articles",
+            "recommendedDate": "2026-11-21",
+            "reviewUrl": "?date=2026-11-21"
+          },
+          {
+            "title": "Narrative character networks are associated with storytelling success",
+            "url": "https://doi.org/10.1093/hcr/hqag004",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "A computational analysis of more than 10,000 novels and 1,000 film screenplays represents stories as networks of characters and interactions. Lower clustering is associated with novel popularity and film ratings, while modularity predicts novel popularity and shorter paths predict film ratings. The study provides a scalable way to connect narrative structure with storytelling success.",
+            "abstractSource": "https://academic.oup.com/hcr/advance-articles",
+            "recommendedDate": "2026-11-21",
+            "reviewUrl": "?date=2026-11-21"
+          },
+          {
+            "title": "Technology-mediated communication among migrant families separated by borders: understanding the tensions of relational maintenance",
+            "url": "https://doi.org/10.1093/hcr/hqag003",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "Interviews with 27 Latina/o/x/e family triads examine technology-mediated relationship maintenance during migration-based separation. Routine contact, real-time interaction, and selective disclosure repeatedly create tensions, while structural barriers and cultural norms distribute relational costs unevenly across family members.",
+            "abstractSource": "https://academic.oup.com/hcr/advance-articles",
+            "recommendedDate": "2026-11-21",
+            "reviewUrl": "?date=2026-11-21"
+          },
+          {
+            "title": "The invisible labor of assimilation by individuals with stigmatized identities: a qualitative study of autistic workers’ organizational socialization",
+            "url": "https://doi.org/10.1093/hcr/hqag002",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "Interviews with 31 autistic workers develop the concept of assimilation labor: deliberate, sustained, and often invisible work required to adapt to neuronormative organizational expectations. The study identifies structural conditions and individual practices that generate disproportionate socialization burdens.",
+            "abstractSource": "https://academic.oup.com/hcr/advance-articles",
+            "recommendedDate": "2026-11-21",
+            "reviewUrl": "?date=2026-11-21"
+          },
+          {
+            "title": "Relationship uncertainty and person-specific dynamics of partner rumination and relational turbulence in day-to-day life",
+            "url": "https://doi.org/10.1093/hcr/hqag001",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "Intensive day-to-day data are used to examine within-person links among relationship uncertainty, partner-focused rumination, and relational turbulence. The study emphasizes person-specific dynamics rather than assuming a single average process across couples and clarifies how uncertainty and rumination vary together over time.",
+            "abstractSource": "https://academic.oup.com/hcr/advance-articles",
+            "recommendedDate": "2026-11-21",
+            "reviewUrl": "?date=2026-11-21"
+          }
+        ]
+      },
+      "papers": [
+        {
+          "title": "Divergent outlooks: how social optimism relates to news consumption",
+          "titleZh": "Not displayed",
+          "authors": "Keren Tenenboim-Weinblatt et al.",
+          "year": 2026,
+          "venue": "Human Communication Research, Advance Access, hqag005",
+          "source": "Oxford Academic",
+          "category": "Communication top journal · new Advance Access research article",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "Panel surveys conducted during the 2022 French presidential election and the Israel–Hamas war are analyzed with multilevel growth models to relate overall and outlet-specific news exposure to levels and trajectories of social optimism. Overall news exposure is not associated with lower optimism. Mainstream and right-wing alternative television use show opposing associations that correspond to the outlets’ alignment with governing power, and war-related projections in Israel diverge over time. The study treats news use as politically contingent rather than uniformly optimism-reducing.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "Panel surveys conducted during the 2022 French presidential election and the Israel–Hamas war are analyzed with multilevel growth models to relate overall and outlet-specific news exposure to levels and trajectories of social optimism. Overall news exposure is not associated with lower optimism. Mainstream and right-wing alternative television use show opposing associations that correspond to the outlets’ alignment with governing power, and war-related projections in Israel diverge over time. The study treats news use as politically contingent rather than uniformly optimism-reducing.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.1093/hcr/hqag005",
+          "doi": "10.1093/hcr/hqag005",
+          "topicIds": [],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "Panel surveys conducted during the 2022 French presidential election and the Israel–Hamas war are analyzed with multilevel growth models to relate overall and outlet-specific news exposure to levels and trajectories of social optimism. Overall news exposure is not associated with lower optimism. Mainstream and right-wing alternative television use show opposing associations that correspond to the outlets’ alignment with governing power, and war-related projections in Israel diverge over time. The study treats news use as politically contingent rather than uniformly optimism-reducing.",
+          "abstractSource": "https://doi.org/10.1093/hcr/hqag005",
+          "abstractUnavailableReason": "English summary based on the publisher or repository abstract; no verbatim republication is claimed.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea or journal rotation.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "publicationDate": "2026-12-03",
+          "publicationDateSource": "Oxford Academic Advance Access",
+          "journalEdition": "SSCI",
+          "jifQuartile": "Q1",
+          "indexSource": "Configured JCR journal list supplied by the user",
+          "quartileSource": "Configured JCR journal list supplied by the user; metric year not inferred"
+        },
+        {
+          "title": "Platform ownership change and the heterogeneous responses of peer production contributors with different orientations",
+          "titleZh": "Not displayed",
+          "authors": "Wenchang Wang and Zhuo Chen",
+          "year": 2026,
+          "venue": "Human Communication Research, Advance Access, hqag010",
+          "source": "Oxford Academic",
+          "category": "Communication top journal · new Advance Access research article",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "Using Microsoft’s acquisition of GitHub as a quasi-experimental normative shock, the study follows more than 120,000 active contributors and over 200 million activities. Engagement declines after the ownership change, but the shift is heterogeneous: intrinsically oriented contributors show a steeper decline, whereas extrinsically oriented contributors respond less strongly. The results connect platform-level ownership and norm changes with contributor orientations and the resilience of peer-production communities.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "Using Microsoft’s acquisition of GitHub as a quasi-experimental normative shock, the study follows more than 120,000 active contributors and over 200 million activities. Engagement declines after the ownership change, but the shift is heterogeneous: intrinsically oriented contributors show a steeper decline, whereas extrinsically oriented contributors respond less strongly. The results connect platform-level ownership and norm changes with contributor orientations and the resilience of peer-production communities.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.1093/hcr/hqag010",
+          "doi": "10.1093/hcr/hqag010",
+          "topicIds": [],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "Using Microsoft’s acquisition of GitHub as a quasi-experimental normative shock, the study follows more than 120,000 active contributors and over 200 million activities. Engagement declines after the ownership change, but the shift is heterogeneous: intrinsically oriented contributors show a steeper decline, whereas extrinsically oriented contributors respond less strongly. The results connect platform-level ownership and norm changes with contributor orientations and the resilience of peer-production communities.",
+          "abstractSource": "https://doi.org/10.1093/hcr/hqag010",
+          "abstractUnavailableReason": "English summary based on the publisher or repository abstract; no verbatim republication is claimed.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea or journal rotation.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "publicationDate": "2026-12-01",
+          "publicationDateSource": "Oxford Academic Advance Access",
+          "journalEdition": "SSCI",
+          "jifQuartile": "Q1",
+          "indexSource": "Configured JCR journal list supplied by the user",
+          "quartileSource": "Configured JCR journal list supplied by the user; metric year not inferred"
+        }
+      ]
+    },
+    {
+      "id": "general-science",
+      "label": "综合顶刊推荐",
+      "target": 1,
+      "sortBy": "publicationDate",
+      "rotationJournalId": "science",
+      "selectedJournalId": "science",
+      "papers": [],
+      "shortfallReason": "The current Science issue and First Release search did not yield a newly verified, unrecommended social-science original research article or review."
+    }
+  ],
+  "coreTracking": [],
+  "coreTrackingNote": "No new owner-submitted core-paper request was present.",
+  "dissertation": {
+    "title": "从被看见到被接收",
+    "timeRange": "Current and high-relevance peer-reviewed research",
+    "selectionNote": "No unused direct formal article passed both the dissertation relevance threshold and permanent-history check today.",
+    "historyCoverage": "Checked the public index and permanent recommendation registry after the 2026-11-17 reset; inaccessible private notes remain outside this coverage.",
+    "selectedPapers": [],
+    "papers": [],
+    "topPapers": [],
+    "shortfallReason": "Both formal dissertation slots remain vacant after strict relevance and permanent-history deduplication."
+  }
+}

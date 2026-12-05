@@ -2,10 +2,43 @@
   "version": 1,
   "records": [
     {
+      "date": "2026-12-05",
+      "title": "Stress and self-efficacy under artificial intelligence disruption: A mixed-methods study on the usage of artificial intelligence among Finnish workers",
+      "identifiers": [
+        "doi:10.1177/14614448261488700",
+        "title:stressandselfefficacyunderartificialintelligencedisruptionamixedmethodsstudyontheusageofartificialintelligenceamongfinnishworkers"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Human-Centered Conversational AI: Effects of Anthropomorphism and Conversational Intelligence on User Well-Being",
+      "identifiers": [
+        "ssrn:7437701",
+        "title:humancenteredconversationalaieffectsofanthropomorphismandconversationalintelligenceonuserwellbeing"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Divergent outlooks: how social optimism relates to news consumption",
+      "identifiers": [
+        "doi:10.1093/hcr/hqag005",
+        "title:divergentoutlookshowsocialoptimismrelatestonewsconsumption"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Platform ownership change and the heterogeneous responses of peer production contributors with different orientations",
+      "identifiers": [
+        "doi:10.1093/hcr/hqag010",
+        "title:platformownershipchangeandtheheterogeneousresponsesofpeerproductioncontributorswithdifferentorientations"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "title": "From Myth to Market: Lessons from Black Myth: Wukong's Success",
       "identifiers": [
         "doi:10.2139/ssrn.5123353",
+        "ssrn:5123353",
         "title:frommythtomarketlessonsfromblackmythwukongssuccess"
       ]
     },
@@ -30,6 +63,7 @@
       "title": "Movies",
       "identifiers": [
         "doi:10.3386/w32220",
+        "nber:w32220",
         "title:movies"
       ]
     },
@@ -38,6 +72,7 @@
       "title": "Breadth vs. Depth: Impacts of Limited and Unlimited Access to Machine Translation in a Global Field Experiment",
       "identifiers": [
         "doi:10.2139/ssrn.5314879",
+        "ssrn:5314879",
         "title:breadthvsdepthimpactsoflimitedandunlimitedaccesstomachinetranslationinaglobalfieldexperiment"
       ]
     },
@@ -650,6 +685,7 @@
       "title": "When Occupational Generative AI Exposure Becomes Replacement Threat: Worker Appraisal and Strain in Finland, Evidence from the Finnish ISSP 2025 Work Orientations Survey",
       "identifiers": [
         "doi:10.2139/ssrn.7451460",
+        "ssrn:7451460",
         "title:whenoccupationalgenerativeaiexposurebecomesreplacementthreatworkerappraisalandstraininfinlandevidencefromthefinnishissp2025workorientationssurvey"
       ]
     },
@@ -730,6 +766,7 @@
       "title": "How Does AI Exacerbate Job Burnout Among Media Professionals? A Multi-Logic Analysis Integrating JD-R and COR",
       "identifiers": [
         "doi:10.2139/ssrn.7411384",
+        "ssrn:7411384",
         "title:howdoesaiexacerbatejobburnoutamongmediaprofessionalsamultilogicanalysisintegratingjdrandcor"
       ]
     },
@@ -786,6 +823,7 @@
       "title": "AI, Human, and Organizational Factors Associated with Work Loneliness",
       "identifiers": [
         "doi:10.2139/ssrn.7365628",
+        "ssrn:7365628",
         "title:aihumanandorganizationalfactorsassociatedwithworkloneliness"
       ]
     },
@@ -938,6 +976,7 @@
       "title": "Working with Generative AI vs Humans: The Impact on Well-being",
       "identifiers": [
         "doi:10.2139/ssrn.6197938",
+        "ssrn:6197938",
         "title:workingwithgenerativeaivshumanstheimpactonwellbeing"
       ]
     },
@@ -1114,6 +1153,7 @@
       "title": "A Game Sense Theory Approach to Translating Culturally Specific Chinese Video Games",
       "identifiers": [
         "doi:10.2139/ssrn.6454141",
+        "ssrn:6454141",
         "title:agamesensetheoryapproachtotranslatingculturallyspecificchinesevideogames"
       ]
     },
@@ -1122,6 +1162,7 @@
       "title": "Investigating the relationship between generative AI usage and wellbeing: a multi-dimensional analysis of work and private life",
       "identifiers": [
         "doi:10.2139/ssrn.6639121",
+        "ssrn:6639121",
         "title:investigatingtherelationshipbetweengenerativeaiusageandwellbeingamultidimensionalanalysisofworkandprivatelife"
       ]
     },
@@ -1170,6 +1211,7 @@
       "title": "Values of China: Toward a Cultural Map",
       "identifiers": [
         "doi:10.2139/ssrn.5078516",
+        "ssrn:5078516",
         "title:valuesofchinatowardaculturalmap"
       ]
     },
@@ -1178,6 +1220,7 @@
       "title": "Algorithmic Public Diplomacy: Analyzing Global Audience Engagement with Independent Kazakhstan Short-form Video Creators on TikTok and Instagram Reels",
       "identifiers": [
         "doi:10.2139/ssrn.7435748",
+        "ssrn:7435748",
         "title:algorithmicpublicdiplomacyanalyzingglobalaudienceengagementwithindependentkazakhstanshortformvideocreatorsontiktokandinstagramreels"
       ]
     },
@@ -1186,6 +1229,7 @@
       "title": "TranslaTalk: A Next-Generation Multilingual Chat Platform Integrating Real-Time Translation and Trendy Interaction Tools",
       "identifiers": [
         "doi:10.2139/ssrn.6711238",
+        "ssrn:6711238",
         "title:translatalkanextgenerationmultilingualchatplatformintegratingrealtimetranslationandtrendyinteractiontools"
       ]
     },
@@ -1194,6 +1238,7 @@
       "title": "AI and Worker Well-being: Evidence from a Nationally Representative Study",
       "identifiers": [
         "doi:10.2139/ssrn.7116979",
+        "ssrn:7116979",
         "title:aiandworkerwellbeingevidencefromanationallyrepresentativestudy"
       ]
     },
@@ -1293,6 +1338,7 @@
       "title": "Coding Cultural Distortion Risk: Operationalizing Decoding Positions in the Transnational Reception of Chinese Online Media Exports",
       "identifiers": [
         "doi:10.2139/ssrn.6858438",
+        "ssrn:6858438",
         "title:codingculturaldistortionriskoperationalizingdecodingpositionsinthetransnationalreceptionofchineseonlinemediaexports"
       ]
     },
@@ -1301,6 +1347,7 @@
       "title": "Constructing Dynamic Soft-Power Indicators from Multilingual Social Media Traces: An Informetric Framework",
       "identifiers": [
         "doi:10.2139/ssrn.7043887",
+        "ssrn:7043887",
         "title:constructingdynamicsoftpowerindicatorsfrommultilingualsocialmediatracesaninformetricframework"
       ]
     },
@@ -1318,6 +1365,7 @@
       "title": "Cyber whip effect: How AI-driven organizational performance expectations increase employee burnout in the generative AI era",
       "identifiers": [
         "doi:10.2139/ssrn.7460686",
+        "ssrn:7460686",
         "title:cyberwhipeffecthowaidrivenorganizationalperformanceexpectationsincreaseemployeeburnoutinthegenerativeaiera"
       ]
     },
@@ -1425,6 +1473,7 @@
       "title": "Cultural Attraction and Cultural Discount: Mechanisms Influencing Chinese Film Export Box Office",
       "identifiers": [
         "doi:10.2139/ssrn.7305971",
+        "ssrn:7305971",
         "title:culturalattractionandculturaldiscountmechanismsinfluencingchinesefilmexportboxoffice"
       ]
     },
@@ -1442,6 +1491,7 @@
       "title": "Platform-Mediated Accommodation and Identity Construction among ‘TikTok Refugees’ on Chinese Social Media",
       "identifiers": [
         "doi:10.2139/ssrn.6464201",
+        "ssrn:6464201",
         "title:platformmediatedaccommodationandidentityconstructionamongtiktokrefugeesonchinesesocialmedia"
       ]
     },
@@ -1450,6 +1500,7 @@
       "title": "Beyond Performance: Replacing a Human Coworker with AI Enhances Motivation",
       "identifiers": [
         "doi:10.2139/ssrn.6924498",
+        "ssrn:6924498",
         "title:beyondperformancereplacingahumancoworkerwithaienhancesmotivation"
       ]
     },
@@ -1598,6 +1649,7 @@
       "title": "The cultural dissemination of web celebrity on safeguarding China’s intangible cultural heritage: a case study of Li Ziqi",
       "identifiers": [
         "doi:10.2139/ssrn.6468709",
+        "ssrn:6468709",
         "title:theculturaldisseminationofwebcelebrityonsafeguardingchinasintangibleculturalheritageacasestudyofliziqi"
       ]
     },
@@ -1605,6 +1657,7 @@
       "date": "2026-11-19",
       "title": "Pro-China YouTubers in Digital Diplomacy: Shaping Americans’ Perceived Credibility, Trust, Media Engagement, and Attitudes Towards China",
       "identifiers": [
+        "ssrn:5496847",
         "title:prochinayoutubersindigitaldiplomacyshapingamericansperceivedcredibilitytrustmediaengagementandattitudestowardschina"
       ]
     },
@@ -1621,6 +1674,7 @@
       "title": "Shifting Work Patterns with Generative AI",
       "identifiers": [
         "doi:10.3386/w33795",
+        "nber:w33795",
         "title:shiftingworkpatternswithgenerativeai"
       ]
     },
@@ -2058,6 +2112,7 @@
       "title": "Do Personal AI Conversations Reduce Loneliness? Evidence from a Pre-Registered Experiment",
       "identifiers": [
         "doi:10.2139/ssrn.7625264",
+        "ssrn:7625264",
         "title:dopersonalaiconversationsreducelonelinessevidencefromapreregisteredexperiment"
       ]
     },

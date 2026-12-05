@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-12-04",
@@ -185,7 +185,7 @@
       "reason": "Official Volume 76 Issue 6 reconciled as one Presidential Address, four Original Articles, one Forum item, and front matter; substantive articles retain English summaries and prior links."
     },
     "hcr": {
-      "lastCheckedAt": "2026-11-28",
+      "lastCheckedAt": "2026-12-05",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-10-17",
@@ -277,6 +277,51 @@
             "https://doi.org/10.1093/hcr/hqag002",
             "https://doi.org/10.1093/hcr/hqag001"
           ]
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "url": "https://academic.oup.com/hcr/advance-articles",
+          "title": "Advance Access · 2026-12-05 complete snapshot",
+          "complete": true,
+          "dois": [
+            "https://doi.org/10.1093/hcr/hqag005",
+            "https://doi.org/10.1093/hcr/hqag010",
+            "https://doi.org/10.1093/hcr/hqag006",
+            "https://doi.org/10.1093/hcr/hqag004",
+            "https://doi.org/10.1093/hcr/hqag003",
+            "https://doi.org/10.1093/hcr/hqag002",
+            "https://doi.org/10.1093/hcr/hqag001"
+          ]
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "url": "https://academic.oup.com/hcr/advance-articles",
+          "title": "Advance Access · 2026-12-05 complete snapshot",
+          "complete": true,
+          "dois": [
+            "https://doi.org/10.1093/hcr/hqag005",
+            "https://doi.org/10.1093/hcr/hqag010",
+            "https://doi.org/10.1093/hcr/hqag006",
+            "https://doi.org/10.1093/hcr/hqag004",
+            "https://doi.org/10.1093/hcr/hqag003",
+            "https://doi.org/10.1093/hcr/hqag002",
+            "https://doi.org/10.1093/hcr/hqag001"
+          ]
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "url": "https://academic.oup.com/hcr/advance-articles",
+          "title": "Advance Access · 2026-12-05 complete snapshot",
+          "complete": true,
+          "dois": [
+            "https://doi.org/10.1093/hcr/hqag005",
+            "https://doi.org/10.1093/hcr/hqag010",
+            "https://doi.org/10.1093/hcr/hqag006",
+            "https://doi.org/10.1093/hcr/hqag004",
+            "https://doi.org/10.1093/hcr/hqag003",
+            "https://doi.org/10.1093/hcr/hqag002",
+            "https://doi.org/10.1093/hcr/hqag001"
+          ]
         }
       ],
       "completedIssues": [
@@ -293,10 +338,10 @@
           ]
         }
       ],
-      "lastAttemptAt": "2026-11-28",
+      "lastAttemptAt": "2026-12-05",
       "status": "completed",
-      "lastCompletedAt": "2026-11-28",
-      "reason": "Official Advance Articles snapshot reconciled as five research articles; all were previously recommended on 2026-11-21 and are linked rather than duplicated."
+      "lastCompletedAt": "2026-12-05",
+      "reason": "Official Advance Access reconciled as seven research articles; hqag005 and hqag010 are new, while five earlier items retain prior links and English summaries."
     },
     "cr": {
       "lastAttemptAt": "2026-11-29",
@@ -797,11 +842,11 @@
       "lastRecommendedPublicationDate": "2026-11-11"
     },
     "science": {
-      "lastAttemptAt": "2026-11-29",
+      "lastAttemptAt": "2026-12-05",
       "status": "no-new",
       "reason": "Science latest issue and First Release records did not yield an unused qualifying social-science original research article or review.",
       "lastCompletedAt": null,
-      "lastCheckedAt": "2026-11-29"
+      "lastCheckedAt": "2026-12-05"
     },
     "science-advances": {
       "lastAttemptAt": "2026-11-30",
