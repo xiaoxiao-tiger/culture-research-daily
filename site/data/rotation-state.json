@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-12-04",
@@ -344,11 +344,11 @@
       "reason": "Official Advance Access reconciled as seven research articles; hqag005 and hqag010 are new, while five earlier items retain prior links and English summaries."
     },
     "cr": {
-      "lastAttemptAt": "2026-11-29",
-      "lastCheckedAt": "2026-11-29",
+      "lastAttemptAt": "2026-12-06",
+      "lastCheckedAt": "2026-12-06",
       "status": "completed",
-      "reason": "Official Volume 53 Issue 8 remained the complete current issue with five research articles; all were previously recommended on 2026-11-22 and are linked rather than duplicated.",
-      "lastCompletedAt": "2026-11-29",
+      "reason": "Official Volume 53 Issue 8 remained the complete current issue with five substantive articles; all were previously recommended and are linked with English summaries rather than duplicated.",
+      "lastCompletedAt": "2026-12-06",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-11-08",
@@ -849,14 +849,14 @@
       "lastCheckedAt": "2026-12-05"
     },
     "science-advances": {
-      "lastAttemptAt": "2026-11-30",
+      "lastAttemptAt": "2026-12-06",
       "status": "no-new",
       "lastCompletedAt": "2026-11-12",
-      "lastCheckedAt": "2026-11-30",
+      "lastCheckedAt": "2026-12-06",
       "lastRecommendedDoi": "https://doi.org/10.1126/sciadv.aeh6128",
       "publicationDate": "2026-10-23",
       "socialScienceAssessment": "confirmed",
-      "reason": "The current issue's qualifying social-science article was already registered on 2026-11-18; no newer unused item was verified."
+      "reason": "Volume 12 Issue 49 contained no unused qualifying social-science original research article or review; a Focus item was excluded from research recommendations."
     },
     "scientific-data": {
       "lastAttemptAt": "2026-12-01",
