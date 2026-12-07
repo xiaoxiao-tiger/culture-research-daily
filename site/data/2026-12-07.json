@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 7,
+  "layoutVersion": "compact-ideas-v1",
+  "date": "2026-12-07",
+  "title": "Research ideas: reception, influencer visits, platform translation, and workplace AI",
+  "summary": "One revised NBER paper on automation and meaningful work, one new JCMC article completing a three-article issue snapshot, and one Scientific Data social-science dataset.",
+  "historyPolicy": "exclude-recommended",
+  "journalPolicy": "jcr-q1-q2-then-q3-q4-then-esci-then-other-peer-reviewed",
+  "searchPlatforms": [
+    "Google Scholar",
+    "NBER",
+    "SSRN",
+    "arXiv"
+  ],
+  "themeSearches": [
+    {
+      "topicId": "culture",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "Chinese mythology foreign audience reception values identification analogy",
+      "timeRange": "verified through 2026-12-07",
+      "purpose": "Dissertation screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ishow-speed",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "IShowSpeed China tour fan attitudes national image mediated intergroup contact",
+      "timeRange": "verified through 2026-12-07",
+      "purpose": "Foreign-influencer screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "x-translation",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "X Twitter built-in automatic translation cross-language replies reposts interaction depth relationship formation",
+      "timeRange": "verified through 2026-12-07",
+      "purpose": "Platform-translation screening",
+      "status": "no unused direct formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ai-wellbeing",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "workplace generative AI employee wellbeing meaningful work burnout autonomy productivity pressure",
+      "timeRange": "verified through 2026-12-07",
+      "purpose": "Workplace-AI screening",
+      "status": "one revised NBER working paper selected; no unused qualifying formal article"
+    }
+  ],
+  "periodicalChecks": [
+    {
+      "platform": "Oxford Academic official issue and article records",
+      "query": "Journal of Computer-Mediated Communication Volume 31 Issue 6",
+      "timeRange": "checked 2026-12-07",
+      "purpose": "Complete communication-top-journal issue",
+      "status": "complete three-article in-progress issue; zmag026 published 2026-12-04 is new, two earlier articles link to prior recommendations"
+    },
+    {
+      "platform": "Scientific Data official article listing",
+      "query": "Scientific Data latest social-science Data Descriptor",
+      "timeRange": "checked 2026-12-07",
+      "purpose": "General top-journal rotation",
+      "status": "one new social-science Data Descriptor published 2026-12-04 selected"
+    }
+  ],
+  "verificationLog": [
+    {
+      "title": "Replaceable but Employed: Automation and the Meaning of Work",
+      "identity": "10.3386/w35559",
+      "status": "verified",
+      "source": "https://www.nber.org/papers/w35559"
+    },
+    {
+      "title": "Different perceptions, shared mechanisms: how AI literacy, risks and benefits may shape pathways to AI adoption across three continents",
+      "identity": "10.1093/jcmc/zmag026",
+      "status": "verified",
+      "source": "https://doi.org/10.1093/jcmc/zmag026"
+    },
+    {
+      "title": "Spatially Explicit Economic Values of Natural Capital",
+      "identity": "10.1038/s41597-026-08616-y",
+      "status": "verified",
+      "source": "https://doi.org/10.1038/s41597-026-08616-y"
+    }
+  ],
+  "searchNote": "Strict formal-topic slots were left vacant rather than filled with low-relevance or repeated articles. The NBER paper is displayed separately and is not treated as peer-reviewed evidence. JCMC's new article uses a substantial English summary based on the publisher abstract because a specific reuse licence for verbatim abstract republication was not relied upon. The Scientific Data abstract is reproduced under a verified CC BY 4.0 licence.",
+  "shortfallReason": "Both dissertation slots, both IShowSpeed slots, both X-translation slots, both workplace-AI formal slots, and three preprint slots remain vacant after strict relevance, quality, and permanent-history screening.",
+  "groups": [
+    {
+      "id": "ishow-speed",
+      "label": "甲亢哥访华",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused SSCI/SCIE JCR Q1-Q4 article directly tested IShowSpeed or a foreign influencer's China visit against fan attitude change, national image, or mediated intergroup contact. Previously registered direct studies were not repeated."
+    },
+    {
+      "id": "x-translation",
+      "label": "X自动翻译",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused peer-reviewed article directly tested X's built-in automatic translation and cross-language replies, reposts, interaction depth, or relationship formation. Translation-quality studies were excluded."
+    },
+    {
+      "id": "ai-wellbeing",
+      "label": "使用AI提升还是降低幸福感",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused direct workplace generative-AI journal article with independently verified Web of Science edition and JCR quartile passed screening today. Previously registered direct studies were not repeated."
+    },
+    {
+      "id": "preprints",
+      "label": "Preprints · arXiv / SSRN / NBER",
+      "target": 4,
+      "sortBy": "topic-publication-date-desc",
+      "papers": [
+        {
+          "title": "Replaceable but Employed: Automation and the Meaning of Work",
+          "titleZh": "Not displayed",
+          "authors": "Joshua S. Gans",
+          "year": 2026,
+          "venue": "NBER Working Paper 35559",
+          "source": "NBER",
+          "category": "Preprint · workplace automation and meaningful work · not peer reviewed",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "This theoretical working paper asks whether automation can reduce the meaning of work before replacing a worker. The model assumes that workers value both useful output and the extent to which their own performance is necessary for producing it. A credible automated capability weakens the second source of meaning even when the machine is not adopted. If wages fully adjust, employers must pay more to retain the worker; with incomplete adjustment, workers bear part of the loss. The model also shows how a developer can profit by making the automated alternative salient, thereby reducing the value of the human-production option and increasing demand for automation. It distinguishes improvements in technical quality from public salience: quality can increase output, whereas salience alone can weaken meaningful work. The paper was first issued in July 2026 and revised in December 2026; it has not completed journal peer review.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "This theoretical working paper asks whether automation can reduce the meaning of work before replacing a worker. The model assumes that workers value both useful output and the extent to which their own performance is necessary for producing it. A credible automated capability weakens the second source of meaning even when the machine is not adopted. If wages fully adjust, employers must pay more to retain the worker; with incomplete adjustment, workers bear part of the loss. The model also shows how a developer can profit by making the automated alternative salient, thereby reducing the value of the human-production option and increasing demand for automation. It distinguishes improvements in technical quality from public salience: quality can increase output, whereas salience alone can weaken meaningful work. The paper was first issued in July 2026 and revised in December 2026; it has not completed journal peer review.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://www.nber.org/papers/w35559",
+          "doi": "10.3386/w35559",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "This theoretical working paper asks whether automation can reduce the meaning of work before replacing a worker. The model assumes that workers value both useful output and the extent to which their own performance is necessary for producing it. A credible automated capability weakens the second source of meaning even when the machine is not adopted. If wages fully adjust, employers must pay more to retain the worker; with incomplete adjustment, workers bear part of the loss. The model also shows how a developer can profit by making the automated alternative salient, thereby reducing the value of the human-production option and increasing demand for automation. It distinguishes improvements in technical quality from public salience: quality can increase output, whereas salience alone can weaken meaningful work. The paper was first issued in July 2026 and revised in December 2026; it has not completed journal peer review.",
+          "abstractSource": "https://www.nber.org/papers/w35559",
+          "abstractUnavailableReason": "English summary based on the publisher or repository abstract; no verbatim republication is claimed.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea or journal rotation.",
+          "publicationType": "preprint",
+          "peerReviewed": false,
+          "publicationStatus": "working-paper",
+          "publicationDate": "2026-12",
+          "publicationDatePrecision": "month",
+          "publicationDateSource": "NBER record; issue date July 2026, revision date December 2026",
+          "nberNumber": "35559",
+          "tierNote": "Direct workplace meaning mechanism; journal peer review not completed."
+        }
+      ],
+      "shortfallReason": "One NBER workplace-automation paper passed the strict relevance threshold after a December 2026 revision. No unused strict-relevance arXiv, SSRN, or NBER manuscript was verified for the dissertation, IShowSpeed, or X built-in translation topics."
+    },
+    {
+      "id": "communication-issue",
+      "label": "传播学顶刊推荐",
+      "target": 1,
+      "sortBy": "issue",
+      "unit": "issue",
+      "collection": {
+        "journalId": "jcmc",
+        "journalName": "Journal of Computer-Mediated Communication",
+        "kind": "issue",
+        "volume": "31",
+        "issue": "6",
+        "title": "Volume 31, Issue 6, November 2026 (In Progress)",
+        "url": "https://academic.oup.com/jcmc/issue/31/6",
+        "checkedAt": "2026-12-07",
+        "complete": true,
+        "toc": [
+          {
+            "title": "The sequential replicant effect in interpersonal sincerity: evidence from AI-mediated apology and gratitude",
+            "url": "https://doi.org/10.1093/jcmc/zmag024",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "recommendedDate": "2026-10-26",
+            "reviewUrl": "https://xiaoxiao-tiger.github.io/culture-research-daily/?date=2026-10-26",
+            "abstractEn": "Across two preregistered, two-wave experiments, cues that artificial intelligence had assisted with apologies or expressions of gratitude consistently reduced perceived sincerity. Making AI mediation salient in an earlier message also increased suspicion of AI use and shaped evaluations of a later message that contained no AI cue, producing a sequential replicant effect."
+          },
+          {
+            "title": "The link between three smartphone school policies and students’ mental health: a growth trajectory approach",
+            "url": "https://doi.org/10.1093/jcmc/zmag025",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "recommendedDate": "2026-10-26",
+            "reviewUrl": "https://xiaoxiao-tiger.github.io/culture-research-daily/?date=2026-10-26",
+            "abstractEn": "Students in three Belgian schools were followed for as many as seven survey waves after the schools adopted different smartphone policies. At baseline, depression and anxiety were highest in the school with a full ban, but trajectories of mental health did not differ significantly across schools. Depressive symptoms increased within both the full-ban school and the school allowing lunchtime use."
+          },
+          {
+            "title": "Different perceptions, shared mechanisms: how AI literacy, risks and benefits may shape pathways to AI adoption across three continents",
+            "url": "https://doi.org/10.1093/jcmc/zmag026",
+            "doi": "10.1093/jcmc/zmag026",
+            "articleType": "Research Article",
+            "status": "new",
+            "abstractEn": "A cross-regional survey tests how AI literacy relates to intentions to adopt AI through two appraisal pathways: affective and cognitive risk perceptions, and perceived usefulness and ease of use. The study analyzes 9,057 respondents from Chinese Mainland, Hong Kong, Taiwan, Singapore, the United States, and the United Kingdom. Respondents in the three Chinese societies report descriptively greater benefits and lower risks than respondents in the United States and United Kingdom, while Singapore displays a mixed pattern. Across all six regions, AI literacy is directly associated with adoption intentions and indirectly associated through greater perceived benefits; in five regions it is also associated through lower affective risk. The results distinguish regional differences in perceived risks and benefits from broad consistency in the mechanisms linking literacy, appraisal, and adoption intention.",
+            "abstractSource": "https://doi.org/10.1093/jcmc/zmag026"
+          }
+        ]
+      },
+      "papers": [
+        {
+          "title": "Different perceptions, shared mechanisms: how AI literacy, risks and benefits may shape pathways to AI adoption across three continents",
+          "titleZh": "Not displayed",
+          "authors": "Ruoheng Liu et al.",
+          "year": 2026,
+          "venue": "Journal of Computer-Mediated Communication, 31(6), zmag026",
+          "source": "Oxford Academic",
+          "category": "Communication top journal · new issue research article",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "A cross-regional survey tests how AI literacy relates to intentions to adopt AI through two appraisal pathways: affective and cognitive risk perceptions, and perceived usefulness and ease of use. The study analyzes 9,057 respondents from Chinese Mainland, Hong Kong, Taiwan, Singapore, the United States, and the United Kingdom. Respondents in the three Chinese societies report descriptively greater benefits and lower risks than respondents in the United States and United Kingdom, while Singapore displays a mixed pattern. Across all six regions, AI literacy is directly associated with adoption intentions and indirectly associated through greater perceived benefits; in five regions it is also associated through lower affective risk. The results distinguish regional differences in perceived risks and benefits from broad consistency in the mechanisms linking literacy, appraisal, and adoption intention.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "A cross-regional survey tests how AI literacy relates to intentions to adopt AI through two appraisal pathways: affective and cognitive risk perceptions, and perceived usefulness and ease of use. The study analyzes 9,057 respondents from Chinese Mainland, Hong Kong, Taiwan, Singapore, the United States, and the United Kingdom. Respondents in the three Chinese societies report descriptively greater benefits and lower risks than respondents in the United States and United Kingdom, while Singapore displays a mixed pattern. Across all six regions, AI literacy is directly associated with adoption intentions and indirectly associated through greater perceived benefits; in five regions it is also associated through lower affective risk. The results distinguish regional differences in perceived risks and benefits from broad consistency in the mechanisms linking literacy, appraisal, and adoption intention.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.1093/jcmc/zmag026",
+          "doi": "10.1093/jcmc/zmag026",
+          "topicIds": [],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "A cross-regional survey tests how AI literacy relates to intentions to adopt AI through two appraisal pathways: affective and cognitive risk perceptions, and perceived usefulness and ease of use. The study analyzes 9,057 respondents from Chinese Mainland, Hong Kong, Taiwan, Singapore, the United States, and the United Kingdom. Respondents in the three Chinese societies report descriptively greater benefits and lower risks than respondents in the United States and United Kingdom, while Singapore displays a mixed pattern. Across all six regions, AI literacy is directly associated with adoption intentions and indirectly associated through greater perceived benefits; in five regions it is also associated through lower affective risk. The results distinguish regional differences in perceived risks and benefits from broad consistency in the mechanisms linking literacy, appraisal, and adoption intention.",
+          "abstractSource": "https://doi.org/10.1093/jcmc/zmag026",
+          "abstractUnavailableReason": "English summary based on the publisher or repository abstract; no verbatim republication is claimed.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea or journal rotation.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "publicationDate": "2026-12-04",
+          "publicationDateSource": "Oxford Academic article record",
+          "journalEdition": "SSCI",
+          "jifQuartile": "Q1",
+          "indexSource": "site/data/journals.json user-supplied SSCI list",
+          "quartileSource": "site/data/journals.json user-supplied JCR quartile; metric year not inferred"
+        }
+      ]
+    },
+    {
+      "id": "general-science",
+      "label": "综合顶刊推荐",
+      "target": 1,
+      "sortBy": "publicationDate",
+      "rotationJournalId": "scientific-data",
+      "selectedJournalId": "scientific-data",
+      "papers": [
+        {
+          "title": "Spatially Explicit Economic Values of Natural Capital",
+          "titleZh": "Not displayed",
+          "authors": "Maximilian Föhl, Nino Cavallaro, Katarzyna Zagórska, et al.",
+          "year": 2026,
+          "venue": "Scientific Data, Online First",
+          "source": "Springer Nature",
+          "category": "General top journal · confirmed social-science data descriptor",
+          "evidence": "Publisher or authoritative scholarly-index record verified",
+          "takeaway": "Policies to restore and conserve nature in alignment with United Nations Sustainable Development Goal 15, and Target 14 of the Kunming-Montreal Global Biodiversity Framework, require integrating nature’s multiple values into decision-making in policies, regulations, planning and development processes. Yet, uncertainty about the comparability of valuation methods and the drivers of heterogeneity of nature’s values across space and societal groups limits uptake and credibility of nature’s values. Here, we present a dataset from an online survey conducted in Germany in the first quarter of 2025 with about 15,000 respondents. The survey is designed to elicit values for changes in protected natural areas and high-nature-value farmland, using three major economic valuation approaches—discrete choice experiment, life satisfaction valuation, and travel cost analysis. In particular, we introduce a novel discrete choice experiment design that explicitly accounts for respondents’ current natural capital endowment. The survey also elicits information on regional natural capital endowment, socio-demographics, political affiliation, nature-relatedness, equity preferences, recreational visits to nature, preferences for nature restoration programs, and self-reported health and life satisfaction. This dataset enables systematic cross-method comparisons, identification of spatial and social determinants of heterogeneity in values, and linkage of monetary estimates to health and well-being indicators, providing policy-relevant evidence for natural-capital accounting and environmental cost-benefit analysis.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "Policies to restore and conserve nature in alignment with United Nations Sustainable Development Goal 15, and Target 14 of the Kunming-Montreal Global Biodiversity Framework, require integrating nature’s multiple values into decision-making in policies, regulations, planning and development processes. Yet, uncertainty about the comparability of valuation methods and the drivers of heterogeneity of nature’s values across space and societal groups limits uptake and credibility of nature’s values. Here, we present a dataset from an online survey conducted in Germany in the first quarter of 2025 with about 15,000 respondents. The survey is designed to elicit values for changes in protected natural areas and high-nature-value farmland, using three major economic valuation approaches—discrete choice experiment, life satisfaction valuation, and travel cost analysis. In particular, we introduce a novel discrete choice experiment design that explicitly accounts for respondents’ current natural capital endowment. The survey also elicits information on regional natural capital endowment, socio-demographics, political affiliation, nature-relatedness, equity preferences, recreational visits to nature, preferences for nature restoration programs, and self-reported health and life satisfaction. This dataset enables systematic cross-method comparisons, identification of spatial and social determinants of heterogeneity in values, and linkage of monetary estimates to health and well-being indicators, providing policy-relevant evidence for natural-capital accounting and environmental cost-benefit analysis.",
+          "relevance": "Direct or explicitly labeled adjacent evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.1038/s41597-026-08616-y",
+          "doi": "10.1038/s41597-026-08616-y",
+          "topicIds": [],
+          "abstractMode": "full",
+          "originalAbstract": "Policies to restore and conserve nature in alignment with United Nations Sustainable Development Goal 15, and Target 14 of the Kunming-Montreal Global Biodiversity Framework, require integrating nature’s multiple values into decision-making in policies, regulations, planning and development processes. Yet, uncertainty about the comparability of valuation methods and the drivers of heterogeneity of nature’s values across space and societal groups limits uptake and credibility of nature’s values. Here, we present a dataset from an online survey conducted in Germany in the first quarter of 2025 with about 15,000 respondents. The survey is designed to elicit values for changes in protected natural areas and high-nature-value farmland, using three major economic valuation approaches—discrete choice experiment, life satisfaction valuation, and travel cost analysis. In particular, we introduce a novel discrete choice experiment design that explicitly accounts for respondents’ current natural capital endowment. The survey also elicits information on regional natural capital endowment, socio-demographics, political affiliation, nature-relatedness, equity preferences, recreational visits to nature, preferences for nature restoration programs, and self-reported health and life satisfaction. This dataset enables systematic cross-method comparisons, identification of spatial and social determinants of heterogeneity in values, and linkage of monetary estimates to health and well-being indicators, providing policy-relevant evidence for natural-capital accounting and environmental cost-benefit analysis.",
+          "abstractEn": "Policies to restore and conserve nature in alignment with United Nations Sustainable Development Goal 15, and Target 14 of the Kunming-Montreal Global Biodiversity Framework, require integrating nature’s multiple values into decision-making in policies, regulations, planning and development processes. Yet, uncertainty about the comparability of valuation methods and the drivers of heterogeneity of nature’s values across space and societal groups limits uptake and credibility of nature’s values. Here, we present a dataset from an online survey conducted in Germany in the first quarter of 2025 with about 15,000 respondents. The survey is designed to elicit values for changes in protected natural areas and high-nature-value farmland, using three major economic valuation approaches—discrete choice experiment, life satisfaction valuation, and travel cost analysis. In particular, we introduce a novel discrete choice experiment design that explicitly accounts for respondents’ current natural capital endowment. The survey also elicits information on regional natural capital endowment, socio-demographics, political affiliation, nature-relatedness, equity preferences, recreational visits to nature, preferences for nature restoration programs, and self-reported health and life satisfaction. This dataset enables systematic cross-method comparisons, identification of spatial and social determinants of heterogeneity in values, and linkage of monetary estimates to health and well-being indicators, providing policy-relevant evidence for natural-capital accounting and environmental cost-benefit analysis.",
+          "abstractSource": "https://doi.org/10.1038/s41597-026-08616-y",
+          "abstractUnavailableReason": "",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Relevant to the named research idea or journal rotation.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "publicationDate": "2026-12-04",
+          "publicationDateSource": "Scientific Data article page",
+          "abstractLicense": "CC BY 4.0 verified on the publisher article page.",
+          "journalEdition": "Scientific Data",
+          "jifQuartile": "Not used for this rotation",
+          "indexSource": "Official Scientific Data article page",
+          "tierNote": "General-top-journal rotation; social-science classification confirmed from the survey, economic valuation, political affiliation, equity, health, and life-satisfaction variables.",
+          "socialScienceAssessment": "confirmed",
+          "socialScienceReason": "The dataset is designed for environmental economics, public policy, social heterogeneity, political affiliation, equity preferences, health, and life-satisfaction research."
+        }
+      ]
+    }
+  ],
+  "coreTracking": [],
+  "coreTrackingNote": "No new owner-submitted core-paper request was present.",
+  "dissertation": {
+    "title": "从被看见到被接收",
+    "timeRange": "New and high-relevance research verified through 2026-12-07",
+    "selectionNote": "No unused direct formal article passed both the dissertation relevance threshold and permanent-history check today.",
+    "historyCoverage": "Checked the public index and permanent recommendation registry after the 2026-11-17 reset; inaccessible private notes remain outside this coverage.",
+    "selectedPapers": [],
+    "papers": [],
+    "topPapers": [],
+    "shortfallReason": "Both formal dissertation slots remain vacant after strict relevance and permanent-history deduplication."
+  }
+}

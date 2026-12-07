@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-12-04",
@@ -396,11 +396,11 @@
       ]
     },
     "jcmc": {
-      "lastAttemptAt": "2026-11-30",
-      "lastCheckedAt": "2026-11-30",
+      "lastAttemptAt": "2026-12-07",
+      "lastCheckedAt": "2026-12-07",
       "status": "completed",
-      "reason": "Official Volume 31 Issue 6 remains complete with two research articles; both retain English summaries and prior recommendation links.",
-      "lastCompletedAt": "2026-11-30",
+      "reason": "Official Volume 31 Issue 6 reconciled as three research articles; zmag026 is new and two earlier articles retain prior links and English summaries.",
+      "lastCompletedAt": "2026-12-07",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-11-16",
@@ -442,6 +442,17 @@
           "dois": [
             "https://doi.org/10.1093/jcmc/zmag024",
             "https://doi.org/10.1093/jcmc/zmag025"
+          ]
+        },
+        {
+          "checkedAt": "2026-12-07",
+          "url": "https://academic.oup.com/jcmc/issue/31/6",
+          "title": "Volume 31, Issue 6, November 2026 (In Progress)",
+          "complete": true,
+          "dois": [
+            "https://doi.org/10.1093/jcmc/zmag024",
+            "https://doi.org/10.1093/jcmc/zmag025",
+            "https://doi.org/10.1093/jcmc/zmag026"
           ]
         }
       ],
@@ -859,14 +870,14 @@
       "reason": "Volume 12 Issue 49 contained no unused qualifying social-science original research article or review; a Focus item was excluded from research recommendations."
     },
     "scientific-data": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-07",
       "status": "completed",
-      "lastCompletedAt": "2026-12-01",
-      "lastRecommendedDoi": "https://doi.org/10.1038/s41597-026-08909-2",
-      "publicationDate": "2026-11-23",
+      "lastCompletedAt": "2026-12-07",
+      "lastRecommendedDoi": "https://doi.org/10.1038/s41597-026-08616-y",
+      "publicationDate": "2026-12-04",
       "socialScienceAssessment": "confirmed",
-      "lastCheckedAt": "2026-12-01",
-      "reason": "Official Scientific Data listing yielded an unrecommended social-policy Data Descriptor published 2026-11-28."
+      "lastCheckedAt": "2026-12-07",
+      "reason": "Official Scientific Data listing yielded a new German natural-capital economic valuation survey Data Descriptor published 2026-12-04."
     },
     "nature-communications": {
       "lastAttemptAt": "2026-12-02",
