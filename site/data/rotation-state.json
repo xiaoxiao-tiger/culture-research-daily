@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-12-04",
@@ -497,11 +497,11 @@
       ]
     },
     "ct": {
-      "lastAttemptAt": "2026-12-01",
-      "lastCheckedAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-08",
+      "lastCheckedAt": "2026-12-08",
       "status": "completed",
-      "lastCompletedAt": "2026-12-01",
-      "reason": "Official Volume 36 Issue 4 remains complete with eight Original Articles; all retain English summaries and prior recommendation links.",
+      "lastCompletedAt": "2026-12-08",
+      "reason": "Official Volume 36 Issue 4 remained the latest complete issue with eight Original Articles; all retain English summaries and prior recommendation links.",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-10-27",
@@ -640,6 +640,12 @@
           "url": "https://academic.oup.com/ct/issue/36/4",
           "complete": true,
           "title": "Volume 36, Issue 4, November 2026"
+        },
+        {
+          "checkedAt": "2026-12-08",
+          "url": "https://academic.oup.com/ct/issue/36/4",
+          "title": "Volume 36, Issue 4, November 2026",
+          "complete": true
         }
       ]
     },
@@ -880,14 +886,14 @@
       "reason": "Official Scientific Data listing yielded a new German natural-capital economic valuation survey Data Descriptor published 2026-12-04."
     },
     "nature-communications": {
-      "lastAttemptAt": "2026-12-02",
+      "lastAttemptAt": "2026-12-08",
       "status": "completed",
-      "lastCompletedAt": "2026-12-02",
-      "lastCheckedAt": "2026-12-02",
-      "lastRecommendedDoi": "10.1038/s41467-026-79919-2",
-      "publicationDate": "2026-11-28",
-      "socialScienceAssessment": "confirmed",
-      "reason": "Official social-sciences listing yielded an unrecommended education-inequality article."
+      "lastCompletedAt": "2026-12-08",
+      "lastCheckedAt": "2026-12-08",
+      "lastRecommendedDoi": "10.1038/s41467-026-80011-y",
+      "publicationDate": "2026-12-03",
+      "socialScienceAssessment": "uncertain",
+      "reason": "Official Nature Communications social-sciences listing yielded a new cross-disciplinary archaeology, history, and human-environment Article published 2026-12-03; classification uncertainty is displayed."
     }
   }
 }
