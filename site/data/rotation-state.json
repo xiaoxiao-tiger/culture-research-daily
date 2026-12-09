@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-12-04",
@@ -650,11 +650,11 @@
       ]
     },
     "nms": {
-      "lastAttemptAt": "2026-12-02",
-      "lastCheckedAt": "2026-12-02",
+      "lastAttemptAt": "2026-12-09",
+      "lastCheckedAt": "2026-12-09",
       "status": "completed",
-      "reason": "Verified the complete December 2026 issue with 31 research articles, DOI links, and English summaries.",
-      "lastCompletedAt": "2026-12-02",
+      "reason": "Official SAGE current-issue and all-issues pages still identify Volume 28 Issue 12 as the complete current issue; all 31 research articles retain English summaries and prior links.",
+      "lastCompletedAt": "2026-12-09",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-11-11",
@@ -717,7 +717,15 @@
         "reportedTotal": 206,
         "verifiedNewestCount": 3,
         "scopeNote": "Verified the three newest research articles only; no claim of complete directory coverage."
-      }
+      },
+      "issues": [
+        {
+          "checkedAt": "2026-12-09",
+          "url": "https://journals.sagepub.com/toc/nmsa/current",
+          "title": "Volume 28, Issue 12, December 2026",
+          "complete": true
+        }
+      ]
     },
     "sms": {
       "lastAttemptAt": "2026-12-03",
@@ -838,14 +846,14 @@
   },
   "general": {
     "pnas": {
-      "lastAttemptAt": "2026-12-03",
+      "lastAttemptAt": "2026-12-09",
       "status": "checked-no-new",
       "lastCompletedAt": "2026-11-27",
-      "lastCheckedAt": "2026-12-03",
+      "lastCheckedAt": "2026-12-09",
       "lastRecommendedDoi": "https://doi.org/10.1073/pnas.2518033123",
       "publicationDate": "2026-11-23",
       "socialScienceAssessment": "confirmed",
-      "reason": "No verified social-science research article newer than the last selected 2026-11-23 publication."
+      "reason": "No unused PNAS social-science article newer than the last verified selection passed screening."
     },
     "nature": {
       "lastAttemptAt": "2026-12-04",

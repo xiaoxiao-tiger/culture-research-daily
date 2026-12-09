@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 7,
+  "layoutVersion": "compact-ideas-v1",
+  "date": "2026-12-09",
+  "title": "Research ideas: reception, influencer visits, platform translation, and workplace AI",
+  "summary": "One new arXiv preprint directly examines how workplace LLM use can reduce colleague help-seeking; strict formal-paper vacancies are preserved, and the complete 31-article current issue of New Media & Society retains English summaries.",
+  "historyPolicy": "exclude-recommended",
+  "journalPolicy": "jcr-q1-q2-then-q3-q4-then-esci-then-other-peer-reviewed",
+  "searchPlatforms": [
+    "Google Scholar",
+    "NBER",
+    "SSRN",
+    "arXiv"
+  ],
+  "themeSearches": [
+    {
+      "topicId": "culture",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "Chinese mythology foreign audience reception values identification analogy",
+      "timeRange": "verified through 2026-12-09",
+      "purpose": "Dissertation screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ishow-speed",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "IShowSpeed China tour fan attitudes national image mediated intergroup contact",
+      "timeRange": "verified through 2026-12-09",
+      "purpose": "Foreign-influencer screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "x-translation",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "X Twitter built-in automatic translation cross-language replies reposts interaction depth relationship formation",
+      "timeRange": "verified through 2026-12-09",
+      "purpose": "Platform-translation screening",
+      "status": "no unused direct formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ai-wellbeing",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "workplace generative AI employee wellbeing job satisfaction work engagement technostress burnout meaningful work autonomy productivity pressure",
+      "timeRange": "verified through 2026-12-09",
+      "purpose": "Workplace-AI screening",
+      "status": "one unused direct arXiv preprint selected; no unused qualifying formal article"
+    }
+  ],
+  "periodicalChecks": [
+    {
+      "platform": "SAGE official current-issue and all-issues pages",
+      "query": "New Media & Society current complete issue",
+      "timeRange": "checked 2026-12-09",
+      "purpose": "Complete communication-top-journal issue",
+      "status": "Volume 28 Issue 12 remains current and complete with 31 research articles; all were previously recommended and retain English summaries"
+    },
+    {
+      "platform": "PNAS official article records and scholarly web index",
+      "query": "PNAS latest social-science research",
+      "timeRange": "checked 2026-12-09",
+      "purpose": "General top-journal rotation",
+      "status": "no unused qualifying social-science article newer than the last verified selection"
+    }
+  ],
+  "verificationLog": [
+    {
+      "title": "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues",
+      "identity": "arXiv:2611.25269",
+      "status": "verified",
+      "source": "https://arxiv.org/abs/2611.25269"
+    }
+  ],
+  "searchNote": "Strict formal-topic slots were left vacant rather than filled with low-relevance, lower-tier, or repeated articles. The arXiv manuscript is displayed separately and explicitly marked as not peer reviewed; its English abstract is reproduced from the author-submitted repository record. The complete New Media & Society issue is retained with English summaries for every research article.",
+  "shortfallReason": "Both dissertation slots, both IShowSpeed slots, both X-translation slots, both workplace-AI formal slots, three preprint slots, and the PNAS slot remain vacant after strict relevance, quality, publication-date, and permanent-history screening.",
+  "groups": [
+    {
+      "id": "ishow-speed",
+      "label": "甲亢哥访华",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused SSCI/SCIE JCR Q1-Q4 article directly tested IShowSpeed or a foreign influencer's China visit against fan attitude change, national image, or mediated intergroup contact. The newly reported second China visit is not yet accompanied by qualifying peer-reviewed research, and previously registered studies were not repeated."
+    },
+    {
+      "id": "x-translation",
+      "label": "X自动翻译",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused peer-reviewed article directly tested X's built-in automatic translation and cross-language replies, reposts, interaction depth, or relationship formation. Other-platform built-in-translation evidence already in the registry was not repeated; translation-quality studies were excluded."
+    },
+    {
+      "id": "ai-wellbeing",
+      "label": "使用AI提升还是降低幸福感",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused direct workplace generative-AI journal article with independently verified Web of Science edition and JCR quartile passed screening today. Previously registered direct studies were not repeated."
+    },
+    {
+      "id": "preprints",
+      "label": "Preprints · arXiv / SSRN / NBER",
+      "target": 4,
+      "sortBy": "topic-publication-date-desc",
+      "papers": [
+        {
+          "title": "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues",
+          "titleZh": "Not displayed",
+          "authors": "Kevin Chow, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Vedant Das Swain",
+          "year": 2026,
+          "venue": "arXiv:2611.25269 [cs.HC]",
+          "source": "arXiv",
+          "category": "Preprint · workplace AI and colleague connection · not peer reviewed",
+          "evidence": "Authoritative repository record and manuscript verified",
+          "takeaway": "Generative AI is becoming embedded in knowledge work as an intelligent collaborator to assist in completing tasks. However, this readily available assistance risks displacing key interactions through which colleague relationships are built and sustained at work. This paper leverages the concept of help-seeking behaviour to investigate whether and how AI usage shapes colleague relationships. We conducted an online experimental vignette study where 248 knowledge workers evaluated scenarios that systematically varied whether and how AI was used across different work tasks. Using linear mixed-effects models, we found that AI-enabled work reduced help-seeking intentions compared to non-AI work across tasks, and especially for brainstorming. Visible AI usage was associated with greater help-seeking intentions towards colleagues, and individual contributors' colleague relationships were more vulnerable than managers. Our findings identify opportunities for workplace AI tools, practices, and policies to preserve colleague relationships in increasingly AI-integrated workplaces.",
+          "theory": "See the linked manuscript.",
+          "data": "See the linked manuscript.",
+          "method": "See the linked manuscript.",
+          "results": "Generative AI is becoming embedded in knowledge work as an intelligent collaborator to assist in completing tasks. However, this readily available assistance risks displacing key interactions through which colleague relationships are built and sustained at work. This paper leverages the concept of help-seeking behaviour to investigate whether and how AI usage shapes colleague relationships. We conducted an online experimental vignette study where 248 knowledge workers evaluated scenarios that systematically varied whether and how AI was used across different work tasks. Using linear mixed-effects models, we found that AI-enabled work reduced help-seeking intentions compared to non-AI work across tasks, and especially for brainstorming. Visible AI usage was associated with greater help-seeking intentions towards colleagues, and individual contributors' colleague relationships were more vulnerable than managers. Our findings identify opportunities for workplace AI tools, practices, and policies to preserve colleague relationships in increasingly AI-integrated workplaces.",
+          "relevance": "Direct workplace generative-AI evidence concerning colleague connection and social well-being.",
+          "limitations": "This is a preprint based on an online experimental vignette study; it has not completed journal peer review.",
+          "url": "https://arxiv.org/abs/2611.25269",
+          "doi": "10.48550/arXiv.2611.25269",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "full",
+          "originalAbstract": "Generative AI is becoming embedded in knowledge work as an intelligent collaborator to assist in completing tasks. However, this readily available assistance risks displacing key interactions through which colleague relationships are built and sustained at work. This paper leverages the concept of help-seeking behaviour to investigate whether and how AI usage shapes colleague relationships. We conducted an online experimental vignette study where 248 knowledge workers evaluated scenarios that systematically varied whether and how AI was used across different work tasks. Using linear mixed-effects models, we found that AI-enabled work reduced help-seeking intentions compared to non-AI work across tasks, and especially for brainstorming. Visible AI usage was associated with greater help-seeking intentions towards colleagues, and individual contributors' colleague relationships were more vulnerable than managers. Our findings identify opportunities for workplace AI tools, practices, and policies to preserve colleague relationships in increasingly AI-integrated workplaces.",
+          "abstractEn": "Generative AI is becoming embedded in knowledge work as an intelligent collaborator to assist in completing tasks. However, this readily available assistance risks displacing key interactions through which colleague relationships are built and sustained at work. This paper leverages the concept of help-seeking behaviour to investigate whether and how AI usage shapes colleague relationships. We conducted an online experimental vignette study where 248 knowledge workers evaluated scenarios that systematically varied whether and how AI was used across different work tasks. Using linear mixed-effects models, we found that AI-enabled work reduced help-seeking intentions compared to non-AI work across tasks, and especially for brainstorming. Visible AI usage was associated with greater help-seeking intentions towards colleagues, and individual contributors' colleague relationships were more vulnerable than managers. Our findings identify opportunities for workplace AI tools, practices, and policies to preserve colleague relationships in increasingly AI-integrated workplaces.",
+          "abstractSource": "https://arxiv.org/abs/2611.25269",
+          "abstractLicense": "arXiv record links the manuscript licence; abstract reproduced from the author-submitted repository record.",
+          "abstractUnavailableReason": "",
+          "readingPriority": "normal",
+          "priorityReason": "Newest unused strict-relevance preprint located for this topic.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Tests whether workplace LLM use displaces colleague help-seeking and connection.",
+          "publicationType": "preprint",
+          "peerReviewed": false,
+          "publicationStatus": "preprint",
+          "publicationDate": "2026-11-18",
+          "publicationDatePrecision": "day",
+          "publicationDateSource": "arXiv submission record",
+          "arxivId": "2611.25269",
+          "tierNote": "Direct workplace social-well-being evidence; journal peer review not completed."
+        }
+      ],
+      "shortfallReason": "One unused arXiv preprint directly studying workplace LLM use, colleague help-seeking, and social connection passed screening. No unused strict-relevance arXiv, SSRN, or NBER manuscript was verified for the dissertation, IShowSpeed, or X built-in translation topics."
+    },
+    {
+      "id": "communication-issue",
+      "label": "传播学顶刊推荐",
+      "target": 0,
+      "sortBy": "issue",
+      "unit": "issue",
+      "collection": {
+        "journalId": "nms",
+        "journalName": "New Media & Society",
+        "kind": "issue",
+        "title": "Volume 28, Issue 12, December 2026",
+        "url": "https://sage.cnpereading.com/toc/NMS/28/12",
+        "checkedAt": "2026-12-09",
+        "complete": true,
+        "toc": [
+          {
+            "title": "Alt-tech everywhere: From fringe platforms to infrastructural condition",
+            "url": "https://doi.org/10.1177/14614448261443291",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "The issue introduction argues that alt-tech has expanded beyond fringe platforms into a broader infrastructure of political communication. Across cases from several regions, it highlights permissive governance, affective amplification, symbolic compression, and cross-platform circulation as forces that increasingly connect alternative and mainstream media environments.",
+            "abstractSource": "https://doi.org/10.1177/14614448261443291",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "The Great Sysop: Elon Musk, X, and the emergence of platform illiberalism",
+            "url": "https://doi.org/10.1177/14614448261424889",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Using more than 1,500 events documenting Twitter's transformation into X, the article identifies simplification of trust-and-safety governance, concentration of authority around Elon Musk, and ideological repurposing of existing controls. It theorizes these changes as platform illiberalism with consequences for speech governance and democratic erosion.",
+            "abstractSource": "https://doi.org/10.1177/14614448261424889",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Ports of illiberalism: Cross-platform diffusion of far right,conspiratorial,and reactionary Rumble videos on Facebook",
+            "url": "https://doi.org/10.1177/14614448251405281",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A content and network analysis traces highly engaged Rumble videos shared on Facebook during 2022–2023. The study distinguishes several kinds of cross-platform 'ports' and shows how central and peripheral actors jointly move far-right and conspiratorial material from alt-tech into mainstream circulation.",
+            "abstractSource": "https://doi.org/10.1177/14614448251405281",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Mirror worlds and misogyny: A mixed-methods analysis of incel discourse across mainstream and alt-tech platforms",
+            "url": "https://doi.org/10.1177/14614448251391737",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Combining BERTopic modeling with qualitative discourse analysis, the study compares incel communication on Reddit and Incels.is. It finds recurring narratives of biologized rejection, dehumanizing gender categories, and glorified violence, arguing that alt-tech intensifies and stabilizes misogynistic grievance already present on mainstream platforms.",
+            "abstractSource": "https://doi.org/10.1177/14614448251391737",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Reappropriating the old platform: Nested alternative practices in Chinese alt-tech spaces",
+            "url": "https://doi.org/10.1177/14614448261424263",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Netnography and 32 interviews examine alternative practices inside China's legacy Tieba platform. Nostalgia, bulletin-board architecture, and local governance allow users to sustain nested forms of alternative community rather than simply exit mainstream platforms, extending theories of how alt-tech formations emerge.",
+            "abstractSource": "https://doi.org/10.1177/14614448261424263",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Conspirative nudge: Visual dynamics,far-right engagement,and alt-tech infrastructures on Telegram during Brazil’s 2022 election day",
+            "url": "https://doi.org/10.1177/14614448251405274",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "The study analyzes 5,384 unique images within 78,032 visual messages from 373 Brazilian far-right Telegram groups and channels on the 2022 presidential runoff day. Computer-vision clustering and qualitative interpretation reveal synchronized information flows, segmented emotional mobilization, and visually encoded conspiratorial nudges.",
+            "abstractSource": "https://doi.org/10.1177/14614448251405274",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "‘Are we going the way of screwtube?’: Alt-tech imaginaries,platform infrastructuralization,and Rumble use during the 2024 US presidential election",
+            "url": "https://doi.org/10.1177/14614448261468207",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A mixed-method analysis of 76,280 replies and related platform material examines Rumble during the 2024 U.S. presidential election. It shows that growth and infrastructural consolidation create tensions between users' anti-mainstream expectations and the platform's evolving moderation, advertising, and governance arrangements.",
+            "abstractSource": "https://doi.org/10.1177/14614448261468207",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "The fringification of funding: Monetization strategies within the Italian anti-mainstream Telegramsphere",
+            "url": "https://doi.org/10.1177/14614448251391738",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Based on 454 Italian anti-mainstream Telegram channels, the study identifies nine monetization tools and five recurring appeals for financial support. Conventional payment systems remain common, but oppositional identity is produced chiefly through frames of independent knowledge, struggle, demanding labor, belonging, and insider advantage.",
+            "abstractSource": "https://doi.org/10.1177/14614448251391738",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Movement to mass-murder: Understanding online radicalisation in the alt-tech ecosystem through the ‘Passages’ of users from 4chan to 8chan",
+            "url": "https://doi.org/10.1177/14614448261420827",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "The article studies migrations from 4chan to 8chan around Gamergate and later mass shootings. It develops the concept of 'passages' to explain how deplatforming events can relocate users and prohibited practices into infrastructures that deepen commitment and facilitate further radicalization.",
+            "abstractSource": "https://doi.org/10.1177/14614448261420827",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "At the backstage of feminised content creation: How influencer marketing agencies and their data practices shape social media work",
+            "url": "https://doi.org/10.1177/14614448251410510",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Algorithmic ethnography, observations, content analysis, and staff interviews investigate influencer-marketing agencies as the backstage of feminized social-media labor. Agency data practices organize anticipation, adaptation, and negotiation, usually aligning creators with platform and advertising logics rather than resisting them.",
+            "abstractSource": "https://doi.org/10.1177/14614448251410510",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Disrupting or invigorating an anti-democratic counterpublic? How highly active commenters engage on RT German’s Facebook page",
+            "url": "https://doi.org/10.1177/14614448251413136",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A mixed-method case study follows the 250 most active commenters on RT German's Facebook page over six months in 2021. It assesses whether intensive audience participation disrupts or reinforces an anti-democratic counterpublic and clarifies the different roles highly active users play in such managed participatory spaces.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413136",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Intergroup contact in virtual reality: The influence of avatar identity,social identity,and contact valence on prejudice",
+            "url": "https://doi.org/10.1177/14614448251411262",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A virtual-reality experiment with 262 U.S. participants varies avatar embodiment, virtual-human group membership, and positive versus negative contact. Stranger-face avatars increased acceptance of outgroup targets, identifiability mediated self-other overlap, and social-dominance orientation conditioned some effects, demonstrating boundaries on mediated intergroup contact.",
+            "abstractSource": "https://doi.org/10.1177/14614448251411262",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Technological affordances,low-power AI,and climate justice among the Ogiek in Kenya’s Mau forest",
+            "url": "https://doi.org/10.1177/14614448251413711",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Interviews, focus groups, and direct observation in Kenya's Mau Forest examine co-designed, low-power AI messaging on feature phones for Ogiek communities. Trust, usability, Indigenous knowledge, and data sovereignty emerge as central conditions for using AI-supported SMS in land-rights, food-security, and climate-resilience work.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413711",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Toxic speech as political participation: How social media users justify toxicity in political discussions",
+            "url": "https://doi.org/10.1177/14614448251412860",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Twenty-five interviews with people who used toxic language in political discussions on Facebook and Twitter show that participants often interpret hostility as political participation. Their justifications center on venting frustration, blunt truth-seeking, and attempts to persuade or mobilize others.",
+            "abstractSource": "https://doi.org/10.1177/14614448251412860",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Ubiquitous local community experiences: The impact of People-Nearby Applications on users’ social capital,local involvement,and sense of community",
+            "url": "https://doi.org/10.1177/14614448251413287",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A survey of 595 users in Italy and the Netherlands tests how People-Nearby Applications relate to local social capital, face-to-face encounters, community involvement, and sense of community. The results clarify when location-based platform use translates into stronger offline local ties rather than remaining purely digital.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413287",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "We had to rely on Instagram: Activist youth in Brazil during the COVID-19 pandemic",
+            "url": "https://doi.org/10.1177/14614448251412349",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Interviews and online observation examine how youth collectives in low-income Brazilian communities relied on Instagram during the COVID-19 pandemic. The analysis links place, platform dependence, and activist practice, showing both the organizational value of social media and the inequalities that shaped access and visibility.",
+            "abstractSource": "https://doi.org/10.1177/14614448251412349",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "From moderation to chaos: Meta’s fact-checking and the battle over truth and free speech",
+            "url": "https://doi.org/10.1177/14614448251413687",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A comparative analysis of 2,053 fact-checks from 16 Meta partners in eight European and Latin American countries, supplemented by 30 expert interviews, examines post-debunking platform responses. Most false content remained visible or was labeled, while fact-checkers generally favored counterspeech, transparency, and limits on algorithmic amplification.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413687",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Smartphone sharing with intimate partners in Australia: Characteristics and implications for cybersecurity",
+            "url": "https://doi.org/10.1177/14614448251414006",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A survey of 967 Australian adults finds that smartphone access sharing is common within intimate relationships. The study maps its prevalence and relational dynamics, showing why security systems and policies that assume strictly individual device use leave important cybersecurity blind spots.",
+            "abstractSource": "https://doi.org/10.1177/14614448251414006",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "How does war look like on the European mainstream media Facebook? A large- N comparison of the media Facebook posts covering Ukraine and Gaza in 24 European countries in spring 2024",
+            "url": "https://doi.org/10.1177/14614448251413689",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "AI-assisted visual analysis and large-scale topic modeling compare more than 90,000 Facebook posts from 51 leading news organizations in 24 European countries during early 2024. The study documents unequal attention to the wars in Ukraine and Gaza and contrasts how each conflict was visually constructed.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413689",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Israeli teenage returnees narrating trauma on TikTok: Platformed identity after captivity in Gaza",
+            "url": "https://doi.org/10.1177/14614448251415024",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A thematic analysis of 67 TikTok videos created by teenage survivors of captivity examines platformed trauma narration. Viral formats, point-of-view storytelling, dark humor, and digital memorialization help participants renegotiate identity and connect private grief with collective memory.",
+            "abstractSource": "https://doi.org/10.1177/14614448251415024",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Social media-fication in the apposphere: Hyperdatafication and the repackaging of personal data",
+            "url": "https://doi.org/10.1177/14614448261416891",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Walkthroughs of Strava, Venmo, and Spotify show how non-social apps repackage backend behavioral data as expressive social content. The authors call this hyperdatafication and argue that it expands platform engagement and affective commodification beyond conventional social-media services.",
+            "abstractSource": "https://doi.org/10.1177/14614448261416891",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "From clicktivism to outsourced activism: Spectacle,dual outsourcing,and the connective logic in platform philanthropy",
+            "url": "https://doi.org/10.1177/14614448251413710",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A mixed-method study analyzes Jimmy Donaldson's creator-led philanthropy as outsourced activism. Audiences transfer attention and charitable intent to a central influencer, who then delegates implementation to organizations and collaborators, producing a spectacle-oriented connective model of participation.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413710",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Leveling up: How users perceive,understand,and experience gamified elements in dating apps and how it shapes their dating scripts",
+            "url": "https://doi.org/10.1177/14614448251413709",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Thirty-one interviews with diverse current and former dating-app users in Portugal examine swipes, likes, matches, and other gamified features. Participants' interpretations of these mechanics shape dating scripts, expectations, self-presentation, and the balance between play and relational seriousness.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413709",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Perceived realism in VR as a multifaceted concept: Insights from interviews and focus groups with experts and non-experts",
+            "url": "https://doi.org/10.1177/14614448251413691",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Twenty-seven interviews and four focus groups with 77 experts and non-experts identify twelve contributors to perceived realism in virtual reality. The factors cluster into five dimensions that extend beyond sensory fidelity and explain how narrative, interaction, embodiment, and context jointly produce realism judgments.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413691",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "The look of “Aww”: Emotional transcoding in GIF repositories on digital media platforms",
+            "url": "https://doi.org/10.1177/14614448251413708",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A qualitative multimodal analysis of 1,000 GIFs from Giphy and Tenor examines how vocal reactions such as 'aww,' 'duh,' and 'wow' become silent visual expressions. The study identifies recurring transcoding conventions and demographic patterns in whose bodies are used to carry platformed emotion.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413708",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "‘Put it away! Put it away!’: Negotiating smartphone norms in performing arts",
+            "url": "https://doi.org/10.1177/14614448251410967",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Interviews with theater professionals and ethnographic observation in Oslo, London, and New York examine contested smartphone norms during live performance. The study proposes a hybrid feedback loop in which embodied audience response and digitally mediated attention jointly reshape liveness.",
+            "abstractSource": "https://doi.org/10.1177/14614448251410967",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Digital leisure or sleep priority? Strategic temporal negotiation of late-night smartphone use in China’s accelerated society",
+            "url": "https://doi.org/10.1177/14614448251410127",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A structural-equation model using 503 Chinese young adults reframes late-night smartphone use as strategic negotiation for personal leisure under social acceleration. Leisure freedom and satisfaction predict intentions, short-term risk discourages use, time pressure increases enactment, and social control can paradoxically reinforce it.",
+            "abstractSource": "https://doi.org/10.1177/14614448251410127",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "Mapping the moral domain in a modern town hall: Moral foundations’ effects on collective action conditioned by ideology and issue",
+            "url": "https://doi.org/10.1177/14614448251413686",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "The study analyzes 210,170 tweets connected to the Australian television program Q&A to test when moral language becomes collective-action talk. Topic, ideology, and issue condition which moral foundations matter, showing that moral mobilization varies across political groupings and discussion contexts.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413686",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "On the Internet no-one knows you’re not a bot: ‘Botting’ on Reddit as participatory culture",
+            "url": "https://doi.org/10.1177/14614448251409210",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A mixed-method case study of mass mushroom-emoji posting on Reddit develops 'botting' as repetitive communication produced manually, semi-automatically, or automatically. The findings show how apparently bot-like behavior can function as in-group participatory culture and provoke a performative counterpublic response.",
+            "abstractSource": "https://doi.org/10.1177/14614448251409210",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "The extrajudicial digital: Disconnection as a legacy of institutional control",
+            "url": "https://doi.org/10.1177/14614448251383854",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "The article reconstructs the disappearance of the U.S. Joint Task Force Guantánamo Twitter account and develops methods for recovering institutional social-media traces. It argues that deletion and disconnection, not only official speech, are techniques through which carceral authority manages networked visibility.",
+            "abstractSource": "https://doi.org/10.1177/14614448251383854",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          },
+          {
+            "title": "What does the news say about Siri,Alexa,and co.? A topic model network analysis of Dutch news messages about virtual assistants between 2011 and 2022",
+            "url": "https://doi.org/10.1177/14614448251413694",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "An Analysis of Topic Model Networks examines 2,059 Dutch news items about virtual assistants from 2011–2022. Coverage peaked in 2019 and later declined, while framing shifted from personal-use consequences toward broader societal implications, informing research on public understanding and adoption.",
+            "abstractSource": "https://doi.org/10.1177/14614448251413694",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-02",
+            "reviewUrl": "?date=2026-12-02&view=daily"
+          }
+        ],
+        "scopeNote": "The official SAGE current-issue and all-issues pages still identify Volume 28 Issue 12 as the complete current issue. All 31 research articles were introduced on 2026-12-02 and retain English summaries."
+      },
+      "papers": []
+    },
+    {
+      "id": "general-science",
+      "label": "综合顶刊推荐",
+      "target": 1,
+      "sortBy": "publicationDate",
+      "rotationJournalId": "pnas",
+      "selectedJournalId": "pnas",
+      "papers": [],
+      "shortfallReason": "No unused PNAS social-science article newer than the last verified selection passed the publication-date and permanent-history checks."
+    }
+  ],
+  "coreTracking": [],
+  "coreTrackingNote": "No owner-submitted core-paper request is present in core-papers.json.",
+  "dissertation": {
+    "title": "从被看见到被接收",
+    "timeRange": "New and high-relevance research verified through 2026-12-09",
+    "selectionNote": "No unused direct formal article passed both the dissertation relevance threshold and permanent-history check today.",
+    "historyCoverage": "Checked the public index and permanent recommendation registry after the 2026-11-17 reset; inaccessible private notes remain outside this coverage.",
+    "selectedPapers": [],
+    "papers": [],
+    "topPapers": [],
+    "shortfallReason": "Both formal dissertation slots remain vacant after strict relevance and permanent-history deduplication."
+  }
+}
