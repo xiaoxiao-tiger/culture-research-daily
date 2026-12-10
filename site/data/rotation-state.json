@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "communication": {
     "joc": {
       "lastAttemptAt": "2026-12-04",
@@ -728,10 +728,10 @@
       ]
     },
     "sms": {
-      "lastAttemptAt": "2026-12-03",
-      "lastCheckedAt": "2026-12-03",
+      "lastAttemptAt": "2026-12-10",
+      "lastCheckedAt": "2026-12-10",
       "status": "completed",
-      "lastCompletedAt": "2026-12-03",
+      "lastCompletedAt": "2026-12-10",
       "onlineSnapshots": [],
       "completedIssues": [
         {
@@ -841,7 +841,15 @@
           ]
         }
       ],
-      "reason": "Verified the current 14-research-article issue; six newly reconciled articles have DOI links and English summaries."
+      "reason": "Official SAGE current issue verified as Volume 12 Issue 4 with 18 research articles plus two corrections; all entries carry English summaries or correction notes, and one previously omitted research article was registered.",
+      "issues": [
+        {
+          "checkedAt": "2026-12-10",
+          "url": "https://journals.sagepub.com/toc/SMS/current",
+          "title": "Volume 12, Issue 4, October–December 2026",
+          "complete": true
+        }
+      ]
     }
   },
   "general": {
@@ -856,14 +864,14 @@
       "reason": "No unused PNAS social-science article newer than the last verified selection passed screening."
     },
     "nature": {
-      "lastAttemptAt": "2026-12-04",
-      "status": "completed",
+      "lastAttemptAt": "2026-12-10",
+      "status": "checked-no-new",
       "lastCompletedAt": "2026-12-04",
-      "lastCheckedAt": "2026-12-04",
+      "lastCheckedAt": "2026-12-10",
       "lastRecommendedDoi": "10.1038/s41586-026-11193-0",
       "publicationDate": "2026-12-02",
       "socialScienceAssessment": "uncertain",
-      "reason": "Official Nature social-sciences listing yielded an unrecommended archaeology and population-history Article using ancient genomics; disciplinary uncertainty is displayed.",
+      "reason": "No unused qualifying social-science research article passed screening on Nature's official social-sciences page; non-eligible Perspective and natural-science items were excluded.",
       "lastRecommendedPublicationDate": "2026-11-11"
     },
     "science": {

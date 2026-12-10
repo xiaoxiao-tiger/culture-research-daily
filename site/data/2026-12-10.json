@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 7,
+  "layoutVersion": "compact-ideas-v1",
+  "date": "2026-12-10",
+  "title": "Research ideas: reception, influencer visits, platform translation, and workplace AI",
+  "summary": "One new SSCI Q2 workplace-AI article and one previously omitted Social Media + Society research article are added; strict topic and preprint vacancies remain explicit, and the complete 18-article plus two-correction communication-journal issue is displayed with English summaries.",
+  "historyPolicy": "exclude-recommended",
+  "journalPolicy": "jcr-q1-q2-then-q3-q4-then-esci-then-other-peer-reviewed",
+  "searchPlatforms": [
+    "Google Scholar",
+    "NBER",
+    "SSRN",
+    "arXiv"
+  ],
+  "themeSearches": [
+    {
+      "topicId": "culture",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "Chinese mythology foreign audience reception values identification analogy",
+      "timeRange": "verified through 2026-12-10",
+      "purpose": "Dissertation screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ishow-speed",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "IShowSpeed China visit fan attitudes national image mediated intergroup contact",
+      "timeRange": "verified through 2026-12-10",
+      "purpose": "Foreign-influencer screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "x-translation",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "X Twitter built-in automatic translation cross-language replies reposts interaction depth relationship formation",
+      "timeRange": "verified through 2026-12-10",
+      "purpose": "Platform-translation screening",
+      "status": "no unused direct formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ai-wellbeing",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "workplace generative AI employee wellbeing job satisfaction work engagement technostress burnout meaningful work autonomy productivity pressure",
+      "timeRange": "verified through 2026-12-10",
+      "purpose": "Workplace-AI screening",
+      "status": "one unused direct SSCI 2025 JCR Q2 article selected; no downgrade used"
+    }
+  ],
+  "periodicalChecks": [
+    {
+      "platform": "SAGE official current-issue page",
+      "query": "Social Media + Society current complete issue",
+      "timeRange": "checked 2026-12-10",
+      "purpose": "Complete communication-top-journal issue",
+      "status": "Volume 12 Issue 4 verified complete with 18 research articles and two corrections; one omitted research article newly registered"
+    },
+    {
+      "platform": "Nature official social-sciences page",
+      "query": "Nature latest social-science research",
+      "timeRange": "checked 2026-12-10",
+      "purpose": "General top-journal rotation",
+      "status": "no unused qualifying social-science research article"
+    }
+  ],
+  "verificationLog": [
+    {
+      "title": "Generative AI-driven uncertainty and employee AI use anxiety: a three-wave study",
+      "identity": "DOI:10.3389/fpsyt.2026.1984684",
+      "status": "verified",
+      "source": "https://doi.org/10.3389/fpsyt.2026.1984684"
+    },
+    {
+      "title": "Navigating Ecological Distress: A Multimodal Ethnography of #EcoAnxiety and #ClimateAnxiety on Instagram",
+      "identity": "DOI:10.1177/20563051261504498",
+      "status": "verified",
+      "source": "https://journals.sagepub.com/doi/abs/10.1177/20563051261504498"
+    }
+  ],
+  "searchNote": "Strict vacancies were preserved instead of adding lower-relevance papers. Frontiers in Psychiatry is identified by the publisher as SSCI and 2025 JCR Q2; its CC BY abstract is reproduced with attribution. The Social Media + Society issue was reconciled against the official current-issue page and now displays all 18 research articles plus two corrections, each with an English summary or correction note.",
+  "shortfallReason": "Both dissertation slots, both IShowSpeed slots, both X-translation slots, one workplace-AI slot, all four preprint slots, and the Nature slot remain vacant after strict relevance, quality, publication-type, and permanent-history screening.",
+  "groups": [
+    {
+      "id": "ishow-speed",
+      "label": "甲亢哥访华",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused SSCI/SCIE article directly tested IShowSpeed or a foreign influencer's China visit against fan attitude change, national image, or mediated intergroup contact; no lower-relevance substitute was used."
+    },
+    {
+      "id": "x-translation",
+      "label": "X自动翻译",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused peer-reviewed article directly tested X's built-in automatic translation and cross-language replies, reposts, interaction depth, or relationship formation; machine-translation quality studies were excluded."
+    },
+    {
+      "id": "ai-wellbeing",
+      "label": "使用AI提升还是降低幸福感",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [
+        {
+          "title": "Generative AI-driven uncertainty and employee AI use anxiety: a three-wave study",
+          "titleZh": "Not displayed",
+          "authors": "Xiaokai Li, Yuhan Gu, and Juntao Wei",
+          "year": 2026,
+          "venue": "Frontiers in Psychiatry, 17, 1984684",
+          "source": "Frontiers",
+          "category": "Workplace AI and well-being · SSCI · 2025 JCR Q2",
+          "evidence": "Publisher record, article text, and publication metadata verified",
+          "takeaway": "Background: Workplace adoption of generative artificial intelligence (GenAI) can create uncertainty about tasks, skill requirements, and job continuity. AI use anxiety refers here to technology-specific apprehension about using AI at work; its clinical significance was not assessed. Drawing on transactional stress theory, this study examines whether generative AI-driven uncertainty is associated with subsequent AI use anxiety through technology complexity and technology insecurity and whether self-assessed AI knowledge conditions these associations.\n\nMethods: We tested the proposed model using a three-wave, time-lagged survey of 765 employees in China, with 15-day intervals between waves. Prior work-related GenAI use was an eligibility criterion, and eligibility relied on unverified self-selection.\n\nResults: Generative AI-driven uncertainty was positively associated with both technology complexity and technology insecurity, which were subsequently positively associated with AI use anxiety. The uncertainty–technology complexity association and the corresponding conditional indirect association with AI use anxiety were stronger at higher levels of self-assessed AI knowledge. Moderation of the technology insecurity pathway was not statistically significant.\n\nConclusion: Generative AI-driven uncertainty showed positive indirect associations with later AI use anxiety through technology complexity and technology insecurity. The uncertainty–technology complexity association was stronger at higher levels of self-assessed AI knowledge. These findings concern technology-specific apprehension in this sample and should not be interpreted as responses to a documented organizational implementation.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "Background: Workplace adoption of generative artificial intelligence (GenAI) can create uncertainty about tasks, skill requirements, and job continuity. AI use anxiety refers here to technology-specific apprehension about using AI at work; its clinical significance was not assessed. Drawing on transactional stress theory, this study examines whether generative AI-driven uncertainty is associated with subsequent AI use anxiety through technology complexity and technology insecurity and whether self-assessed AI knowledge conditions these associations.\n\nMethods: We tested the proposed model using a three-wave, time-lagged survey of 765 employees in China, with 15-day intervals between waves. Prior work-related GenAI use was an eligibility criterion, and eligibility relied on unverified self-selection.\n\nResults: Generative AI-driven uncertainty was positively associated with both technology complexity and technology insecurity, which were subsequently positively associated with AI use anxiety. The uncertainty–technology complexity association and the corresponding conditional indirect association with AI use anxiety were stronger at higher levels of self-assessed AI knowledge. Moderation of the technology insecurity pathway was not statistically significant.\n\nConclusion: Generative AI-driven uncertainty showed positive indirect associations with later AI use anxiety through technology complexity and technology insecurity. The uncertainty–technology complexity association was stronger at higher levels of self-assessed AI knowledge. These findings concern technology-specific apprehension in this sample and should not be interpreted as responses to a documented organizational implementation.",
+          "relevance": "Direct evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.3389/fpsyt.2026.1984684",
+          "doi": "10.3389/fpsyt.2026.1984684",
+          "topicIds": [
+            "ai-wellbeing"
+          ],
+          "abstractMode": "full",
+          "originalAbstract": "Background: Workplace adoption of generative artificial intelligence (GenAI) can create uncertainty about tasks, skill requirements, and job continuity. AI use anxiety refers here to technology-specific apprehension about using AI at work; its clinical significance was not assessed. Drawing on transactional stress theory, this study examines whether generative AI-driven uncertainty is associated with subsequent AI use anxiety through technology complexity and technology insecurity and whether self-assessed AI knowledge conditions these associations.\n\nMethods: We tested the proposed model using a three-wave, time-lagged survey of 765 employees in China, with 15-day intervals between waves. Prior work-related GenAI use was an eligibility criterion, and eligibility relied on unverified self-selection.\n\nResults: Generative AI-driven uncertainty was positively associated with both technology complexity and technology insecurity, which were subsequently positively associated with AI use anxiety. The uncertainty–technology complexity association and the corresponding conditional indirect association with AI use anxiety were stronger at higher levels of self-assessed AI knowledge. Moderation of the technology insecurity pathway was not statistically significant.\n\nConclusion: Generative AI-driven uncertainty showed positive indirect associations with later AI use anxiety through technology complexity and technology insecurity. The uncertainty–technology complexity association was stronger at higher levels of self-assessed AI knowledge. These findings concern technology-specific apprehension in this sample and should not be interpreted as responses to a documented organizational implementation.",
+          "abstractEn": "Background: Workplace adoption of generative artificial intelligence (GenAI) can create uncertainty about tasks, skill requirements, and job continuity. AI use anxiety refers here to technology-specific apprehension about using AI at work; its clinical significance was not assessed. Drawing on transactional stress theory, this study examines whether generative AI-driven uncertainty is associated with subsequent AI use anxiety through technology complexity and technology insecurity and whether self-assessed AI knowledge conditions these associations.\n\nMethods: We tested the proposed model using a three-wave, time-lagged survey of 765 employees in China, with 15-day intervals between waves. Prior work-related GenAI use was an eligibility criterion, and eligibility relied on unverified self-selection.\n\nResults: Generative AI-driven uncertainty was positively associated with both technology complexity and technology insecurity, which were subsequently positively associated with AI use anxiety. The uncertainty–technology complexity association and the corresponding conditional indirect association with AI use anxiety were stronger at higher levels of self-assessed AI knowledge. Moderation of the technology insecurity pathway was not statistically significant.\n\nConclusion: Generative AI-driven uncertainty showed positive indirect associations with later AI use anxiety through technology complexity and technology insecurity. The uncertainty–technology complexity association was stronger at higher levels of self-assessed AI knowledge. These findings concern technology-specific apprehension in this sample and should not be interpreted as responses to a documented organizational implementation.",
+          "abstractSource": "https://doi.org/10.3389/fpsyt.2026.1984684",
+          "abstractUnavailableReason": "",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Directly examines workplace generative-AI uncertainty and employee AI-use anxiety.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "abstractLicense": "CC BY; verbatim author abstract reproduced from the publisher article.",
+          "journalEdition": "SSCI",
+          "jifQuartile": "Q2",
+          "jcrYear": 2025,
+          "indexSource": "Frontiers journal facts page and 2025 JCR metrics table published in 2026",
+          "tierNote": "Tier 1: SSCI, 2025 JCR Q2; no downgrade used.",
+          "publicationDate": "2026-12-04",
+          "publicationDatePrecision": "day",
+          "publicationDateSource": "Frontiers publisher record"
+        }
+      ],
+      "shortfallReason": "One direct Tier-1 article passed screening. The second slot remains vacant because no other unused direct article passed both relevance and independently stated Web of Science/JCR requirements."
+    },
+    {
+      "id": "preprints",
+      "label": "Preprints · arXiv / SSRN / NBER",
+      "target": 4,
+      "sortBy": "topic-publication-date-desc",
+      "papers": [],
+      "shortfallReason": "No unused strict-relevance arXiv, SSRN, or NBER manuscript was found for any of the four topics after permanent-history deduplication; previously recommended manuscripts were not repeated."
+    },
+    {
+      "id": "communication-issue",
+      "label": "传播学顶刊推荐",
+      "target": 1,
+      "sortBy": "issue",
+      "unit": "issue",
+      "collection": {
+        "journalId": "sms",
+        "journalName": "Social Media + Society",
+        "kind": "issue",
+        "title": "Volume 12, Issue 4, October–December 2026",
+        "url": "https://journals.sagepub.com/toc/SMS/current",
+        "checkedAt": "2026-12-10",
+        "complete": true,
+        "scopeNote": "Official SAGE current issue verified as 18 research articles plus two corrections. Every entry carries an English abstract summary or correction note; one previously omitted research article is newly registered.",
+        "toc": [
+          {
+            "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+            "url": "https://doi.org/10.1177/20563051261467816",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A multimodal and thematic analysis examines how American users who moved from TikTok to Rednote during the 2025 U.S. TikTok ban used the #CatTax convention to negotiate cross-cultural adaptation. Cat images, mixed Chinese-English expression, and local platform symbols helped newcomers signal goodwill and gain acceptance, while the newcomers also broadened the convention into a more general pet-tax practice. The study treats this exchange as user-led cultural integration across a politically charged platform migration.",
+            "abstractSource": "https://sage.cnpereading.com/toc/SMS/12/4",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-03",
+            "reviewUrl": "?date=2026-12-03&view=daily"
+          },
+          {
+            "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+            "url": "https://doi.org/10.1177/20563051261483376",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "A preregistered survey experiment finds that most people distinguish photorealistic AI-generated images from authentic images only around chance level, with modest advantages for younger, analytically minded, and experienced users.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Webs of Ainu Mosir: Indigenous Creative Networks on YouTube",
+            "url": "https://doi.org/10.1177/20563051261487940",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "A social-network analysis examines how Ainu creators use YouTube to form Indigenous creative networks and make cultural expression visible within platformed media systems.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Social Media Platform Repertoires in Everyday Life: Measuring Social Media Use With Passive Metering",
+            "url": "https://doi.org/10.1177/20563051261488115",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "Passive metering is used to measure how people combine multiple social platforms in everyday repertoires, addressing limitations of self-reports and single-platform behavioral data.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
+            "url": "https://doi.org/10.1177/20563051261489877",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "An ethnographic content analysis documents how racially traumatic social-media content affects Black youths’ well-being and how platform systems participate in the circulation of that harm.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Automated Influence: How Social Bots Reshape Discursive Opportunities in Online Activism",
+            "url": "https://doi.org/10.1177/20563051261490338",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "The study adapts the discursive-opportunity framework to show how social bots alter visibility, resonance, and legitimacy in online protest discourse.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Careful Dis/Connection: Bringing Digital (Inter)Dependent Relations Out From the Shadows of Autonomy",
+            "url": "https://doi.org/10.1177/20563051261490645",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "A conceptual analysis argues that digital disconnection should be understood through interdependence and care rather than an ideal of autonomous withdrawal from devices and platforms.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Do Experts Agree About Misinformation? Evidence From Three Annual Surveys",
+            "url": "https://doi.org/10.1177/20563051261495196",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "Three annual expert surveys assess agreement about the prevalence, spread, and effects of misinformation, identifying both areas of consensus and persistent uncertainty.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Exploring the Predictors and Outcomes of Perceived Algorithm Responsiveness in Social Media Feeds: Combining Longitudinal and Computational Methods",
+            "url": "https://doi.org/10.1177/20563051261496376",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "Longitudinal and computational analyses examine which message cues predict perceived algorithm responsiveness and how those perceptions relate to later social-media use.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Women Sustaining TikTok as Supplementary Information Infrastructure for Flexible Work Arrangements: Gendered Conditions, Community and Surveillance",
+            "url": "https://doi.org/10.1177/20563051261496968",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "The study examines how women use TikTok as an informal information infrastructure for interpreting flexible work, while navigating gendered community support and surveillance.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Erratum to “Sharing the Alternative: The Role of Digital Platforms for Alternative News-Sharing Behavior”",
+            "url": "https://doi.org/10.1177/20563051261497545",
+            "articleType": "Correction",
+            "status": "non-research",
+            "abstractEn": "This item is an erratum to the named article and is listed to preserve the complete official issue contents; it is not counted as a new research recommendation.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current"
+          },
+          {
+            "title": "Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe",
+            "url": "https://doi.org/10.1177/20563051261498067",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "A case study of the Chinese AI role-play service XingYe develops the concept of scripted intimacy. The analysis argues that intimacy is jointly produced through platform-guided relationship configuration, collaborative human-AI role-play, and community circulation of emotional scripts. The contribution is to show that AI intimacy is not only a private dyadic experience but also an institutionally organized and communally reproduced relational practice.",
+            "abstractSource": "https://sage.cnpereading.com/toc/SMS/12/4",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-03",
+            "reviewUrl": "?date=2026-12-03&view=daily"
+          },
+          {
+            "title": "“I Share Your Sentiment”—A Longitudinal Study of Facebook Post Sentiment and Sharing",
+            "url": "https://doi.org/10.1177/20563051261501463",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "A population-level analysis of Norwegian political parties’ Facebook posts from 2016 to 2025 tests how negative, positive, and neutral sentiment predicts sharing over time.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-19",
+            "reviewUrl": "?date=2026-11-19"
+          },
+          {
+            "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
+            "url": "https://doi.org/10.1177/20563051261502615",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Three studies test an emotional loop in LLM-based fact-checking. An audit of four public LLMs across 24,000 responses finds that emotional prompts, especially negative ones, can improve detection of partially false claims while intensifying the emotion of model replies. Two user studies with 400 and 299 participants show that negatively toned replies can reduce perceived credibility among users already experiencing negative emotion, revealing a trade-off between model correctness and audience trust.",
+            "abstractSource": "https://sage.cnpereading.com/toc/SMS/12/4",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-03",
+            "reviewUrl": "?date=2026-12-03&view=daily"
+          },
+          {
+            "title": "Fandom Rupture in the Movement Society: Reactive Collective Participation Through Affective Practices",
+            "url": "https://doi.org/10.1177/20563051261502656",
+            "articleType": "Research Article",
+            "status": "previously-recommended",
+            "abstractEn": "The article explains how affective practices sustain movement-like participation after an external shock draws heterogeneous fandom actors into a shared platform arena before a collective goal has formed.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current",
+            "recommendedDate": "2026-11-16",
+            "reviewUrl": "?date=2026-11-16"
+          },
+          {
+            "title": "Navigating Ecological Distress: A Multimodal Ethnography of #EcoAnxiety and #ClimateAnxiety on Instagram",
+            "url": "https://doi.org/10.1177/20563051261504498",
+      "doi": "10.1177/20563051261504498",
+            "articleType": "Research article",
+            "status": "new",
+            "abstractEn": "A patchwork digital autoethnography combined with multimodal critical discourse analysis examines Instagram posts using #EcoAnxiety and #ClimateAnxiety. The study identifies three recurring repertoires: emotional confession by eco-influencers, psychoeducational slideshows that validate eco-anxiety while inviting political action, and satirical posts that challenge therapeutic framing and toxic positivity. These repertoires position viewers as mindful self-managers, empowered eco-worriers, or satirical critics. The findings reject a simple opposition between individualized coping and collective politics, showing how platformed affective pedagogy can both personalize distress and support political endurance and solidarity.",
+            "abstractSource": "https://journals.sagepub.com/doi/abs/10.1177/20563051261504498",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract."
+          },
+          {
+            "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+            "url": "https://doi.org/10.1177/20563051261505590",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Textual analysis of 2,093 original Weibo posts and participant observation of the 'naked child' incident introduce quasi-visibility as a condition between full visibility and invisibility. Users respond by shifting spaces, maneuvering discursively, constructing identities, marking group boundaries, and contesting platform control. The study reframes algorithmic resistance as continuing management of ambiguous visibility rather than a binary struggle against disappearance.",
+            "abstractSource": "https://sage.cnpereading.com/toc/SMS/12/4",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-03",
+            "reviewUrl": "?date=2026-12-03&view=daily"
+          },
+          {
+            "title": "Virtual Reality Live-Streaming in China: Mandated Social Presence and Civilised Body",
+            "url": "https://doi.org/10.1177/20563051261508912",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Autoethnography and semi-structured user interviews investigate sexually suggestive content in Chinese virtual-reality live-streaming after ByteDance's acquisition of PICO. The analysis argues that VR social presence enables voyeuristic experiences that blur privacy and intimacy, while the discourse surrounding such content reinforces classed and nonurban stigma. The article connects embodied platform experience with policy concerns about civility and morality in digital spaces.",
+            "abstractSource": "https://sage.cnpereading.com/toc/SMS/12/4",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-03",
+            "reviewUrl": "?date=2026-12-03&view=daily"
+          },
+          {
+            "title": "Toxicity in Context: Community Toxicity,Partisan Identity,and Political Engagement on Reddit",
+            "url": "https://doi.org/10.1177/20563051261510450",
+            "articleType": "Research article",
+            "status": "previously-recommended",
+            "abstractEn": "Large-scale data from political communities on Reddit test how community-level toxicity conditions engagement with toxic and partisan-toxic comments. Toxic comments receive relatively more replies in highly toxic communities and consistently attract more toxic replies across community types. In high-toxicity settings, users engage more with attacks on their political ingroup than with attacks on the outgroup, whereas lower-toxicity norms appear to weaken this identity-defensive asymmetry.",
+            "abstractSource": "https://sage.cnpereading.com/toc/SMS/12/4",
+            "abstractNote": "English summary based on publisher abstract; not a verbatim abstract.",
+            "recommendedDate": "2026-12-03",
+            "reviewUrl": "?date=2026-12-03&view=daily"
+          },
+          {
+            "title": "Corrigendum to “Institutionalized Sharenting: Industry Dynamics Shaping Children’s Visibility in Influencer Content”",
+            "url": "https://doi.org/10.1177/20563051261515475",
+            "articleType": "Correction",
+            "status": "non-research",
+            "abstractEn": "This item is a corrigendum to the named article and is listed to preserve the complete official issue contents; it is not counted as a new research recommendation.",
+            "abstractSource": "https://journals.sagepub.com/toc/SMS/current"
+          }
+        ]
+      },
+      "papers": [
+        {
+          "title": "Navigating Ecological Distress: A Multimodal Ethnography of #EcoAnxiety and #ClimateAnxiety on Instagram",
+          "titleZh": "Not displayed",
+          "authors": "Christian A. Palacios Haugestad",
+          "year": 2026,
+          "venue": "Social Media + Society, 12(4)",
+          "source": "SAGE",
+          "category": "Communication top journal · current complete issue reconciliation",
+          "evidence": "Publisher record, article text, and publication metadata verified",
+          "takeaway": "A patchwork digital autoethnography combined with multimodal critical discourse analysis examines Instagram posts using #EcoAnxiety and #ClimateAnxiety. The study identifies three recurring repertoires: emotional confession by eco-influencers, psychoeducational slideshows that validate eco-anxiety while inviting political action, and satirical posts that challenge therapeutic framing and toxic positivity. These repertoires position viewers as mindful self-managers, empowered eco-worriers, or satirical critics. The findings reject a simple opposition between individualized coping and collective politics, showing how platformed affective pedagogy can both personalize distress and support political endurance and solidarity.",
+          "theory": "See the linked article.",
+          "data": "See the linked article.",
+          "method": "See the linked article.",
+          "results": "A patchwork digital autoethnography combined with multimodal critical discourse analysis examines Instagram posts using #EcoAnxiety and #ClimateAnxiety. The study identifies three recurring repertoires: emotional confession by eco-influencers, psychoeducational slideshows that validate eco-anxiety while inviting political action, and satirical posts that challenge therapeutic framing and toxic positivity. These repertoires position viewers as mindful self-managers, empowered eco-worriers, or satirical critics. The findings reject a simple opposition between individualized coping and collective politics, showing how platformed affective pedagogy can both personalize distress and support political endurance and solidarity.",
+          "relevance": "Direct evidence under the strict topic hierarchy.",
+          "limitations": "See the linked source for design-specific limitations.",
+          "url": "https://doi.org/10.1177/20563051261504498",
+          "doi": "10.1177/20563051261504498",
+          "topicIds": [],
+          "abstractMode": "summary",
+          "originalAbstract": "",
+          "abstractEn": "A patchwork digital autoethnography combined with multimodal critical discourse analysis examines Instagram posts using #EcoAnxiety and #ClimateAnxiety. The study identifies three recurring repertoires: emotional confession by eco-influencers, psychoeducational slideshows that validate eco-anxiety while inviting political action, and satirical posts that challenge therapeutic framing and toxic positivity. These repertoires position viewers as mindful self-managers, empowered eco-worriers, or satirical critics. The findings reject a simple opposition between individualized coping and collective politics, showing how platformed affective pedagogy can both personalize distress and support political endurance and solidarity.",
+          "abstractSource": "https://doi.org/10.1177/20563051261504498",
+          "abstractUnavailableReason": "English summary based on publisher abstract; no verbatim republication is claimed.",
+          "readingPriority": "normal",
+          "priorityReason": "Strict relevance and quality screening.",
+          "readingUse": "Compact evidence briefing.",
+          "researchConnection": "Newly reconciled research article in the complete rotating communication-journal issue.",
+          "publicationType": "journal",
+          "peerReviewed": true,
+          "publicationStatus": "published",
+          "abstractLicense": "No verbatim abstract is reproduced; English summary based on the publisher abstract.",
+          "journalEdition": "SSCI",
+          "jifQuartile": "Q1",
+          "indexSource": "Repository journals.json and official SAGE current-issue page",
+          "publicationDate": "2026-11-26",
+          "publicationDateSource": "SAGE publisher record"
+        }
+      ]
+    },
+    {
+      "id": "general-science",
+      "label": "综合顶刊推荐",
+      "target": 1,
+      "sortBy": "publicationDate",
+      "rotationJournalId": "nature",
+      "selectedJournalId": "nature",
+      "papers": [],
+      "shortfallReason": "Nature's current social-sciences page contained no unused qualifying social-science research article. A public-opinion Perspective was excluded because this slot requires research, research review, or social-science data, and a dog palaeogenomics article was not used as social-science evidence."
+    }
+  ],
+  "coreTracking": [],
+  "coreTrackingNote": "No owner-submitted core-paper request is present in core-papers.json.",
+  "dissertation": {
+    "title": "从被看见到被接收",
+    "timeRange": "New and high-relevance research verified through 2026-12-10",
+    "selectionNote": "No unused direct formal article passed both the dissertation relevance threshold and permanent-history check today.",
+    "historyCoverage": "Checked the public index and permanent recommendation registry after the 2026-11-17 reset; inaccessible private notes remain outside this coverage.",
+    "selectedPapers": [],
+    "papers": [],
+    "topPapers": [],
+    "shortfallReason": "Both formal dissertation slots remain vacant after strict relevance and permanent-history deduplication."
+  }
+}
