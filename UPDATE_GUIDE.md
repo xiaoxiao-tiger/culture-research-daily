@@ -1,5 +1,15 @@
 # 每日研究简报更新指南
 
+## 双插件检索规则（2026-12-11起，检索渠道方面优先于所有旧规则）
+
+- 每日博士论文专题及三个研究构想均须尝试使用 Sider Scholar 和 Consensus 两个插件进行实际文献发现；保留 Google Scholar、NBER、SSRN、arXiv、出版方官网及官方 RSS 原有渠道。本节取代旧规则中“不使用 Sider Scholar”及仅限四库的限制。
+- Sider Scholar：使用 Google Scholar 和 OpenAlex 接口进行关键词、作者、期刊、日期及引用量检索，arXiv 可使用原生接口。OpenAlex 引用数须标明实际来源，不冒称 Google Scholar 引用数。
+- Consensus：逐一对博士专题及三个研究构想进行语义检索，发现直接相关实证研究、理论机制及相邻证据。不得将生成的综合结论冒充论文原始摘要。
+- 合并两插件及原有渠道候选，按 DOI、规范化英文题名、预印本 ID 及版本别名去重；优先直接相关性、期刊质量和时效性，不按插件分配入选配额。正式论文维持 JCR SSCI/SCI/SCIE Q1/Q2 优先、Q3/Q4 次之、ESCI 再次的既有规则。JCR 分区独立核验，不以 SJR 或插件等级替代。
+- 传播学顶刊与综合顶刊仍以出版方官方目录及既定轮换为主，两插件用于补充和核验；预印本维持现行主题配额及 arXiv/SSRN/NBER 范围，按公开或修订日期选择，SSRN/NBER 优先官方来源。
+- 每次运行在 themeSearches、verificationLog 或现有兼容字段中如实记录插件名称、可确认的底层数据库、实际检索式、日期、状态及核验渠道。若任一插件不可用或失败，记录原因并使用另一插件和原有合法渠道继续；两者均不可用须明确说明降级，不伪造调用、引用数、摘要或结果。
+- 英文原题及英文摘要核验与许可、永久历史去重、schemaVersion:7、compact-ideas-v1、栏目配额、轮换、发布验证及既有用户设置均保持不变。
+
 ## 精简专题版规则（2026-11-16起，优先级最高）
 
 本节取代下文关于schemaVersion:6、四栏目、culture/sycophancy/methods三主题、博士专题5至8篇和长篇逐项解读的旧规则。历史简报不改写；新简报使用schemaVersion:7与compact-ideas-v1布局。
@@ -79,7 +89,7 @@ target:1，sortBy:publicationDate。不使用关键词，按PNAS、Nature、Scie
 
 ## 内容、检索与去重
 
-前两栏仅Google Scholar、NBER、SSRN、arXiv；不使用WoS或Sider Scholar。后两栏允许直接浏览上述指定期刊出版方目录和文章，不能套用旧四库限制而跳过。themeSearches分别列各主题各平台实际式、渠道、时间、状态；periodicalChecks分别列两类期刊浏览的目录URL、范围、状态；verificationLog单列逐篇身份、摘要、全文、引用核验。域名公开网页检索不得冒称站内高级检索。访问失败如实说明，不绕验证、不索取密码。
+主题检索渠道遵循文首双插件检索规则；原有Google Scholar、NBER、SSRN、arXiv继续保留，不使用WoS作为直接检索渠道。后两栏允许直接浏览上述指定期刊出版方目录和文章，不能套用旧四库限制而跳过。themeSearches分别列各主题各平台实际式、渠道、时间、状态；periodicalChecks分别列两类期刊浏览的目录URL、范围、状态；verificationLog单列逐篇身份、摘要、全文、引用核验。域名公开网页检索不得冒称站内高级检索。访问失败如实说明，不绕验证、不索取密码。
 
 按DOI、arXiv ID、规范化题名和已核验identityAliases对recommended.json永久历史及本期所有papers去重，跨栏目、跨平台、修订版与正式版本均不重复。toc中的已推荐目录引用不是新推荐，rebuild_registry只登记papers。历史永久追加，即使旧简报移出index也不删除；2026-10-03测试不计入历史，此规则不意味着清空任何正式简报。
 
