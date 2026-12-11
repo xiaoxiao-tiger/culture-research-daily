@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 7,
+  "layoutVersion": "compact-ideas-v1",
+  "date": "2026-12-11",
+  "title": "Research ideas: reception, influencer visits, platform translation, and workplace AI",
+  "summary": "No unused paper passed today's strict relevance, quality, publication-type, and permanent-history checks. The complete current Journal of Communication issue retains English summaries, and the Friday review synthesizes the strongest three papers from the past seven days.",
+  "historyPolicy": "exclude-recommended",
+  "journalPolicy": "jcr-q1-q2-then-q3-q4-then-esci-then-other-peer-reviewed",
+  "searchPlatforms": [
+    "Google Scholar",
+    "NBER",
+    "SSRN",
+    "arXiv"
+  ],
+  "themeSearches": [
+    {
+      "topicId": "culture",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "Chinese mythology foreign audience reception values identification analogy",
+      "timeRange": "verified through 2026-12-11",
+      "purpose": "Dissertation screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "ishow-speed",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "IShowSpeed China visit fan attitudes national image mediated intergroup contact",
+      "timeRange": "verified through 2026-12-11",
+      "purpose": "Foreign-influencer screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint"
+    },
+    {
+      "topicId": "x-translation",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "X Twitter built-in automatic translation cross-language replies reposts interaction depth relationship formation",
+      "timeRange": "verified through 2026-12-11",
+      "purpose": "Platform-translation screening",
+      "status": "no unused direct formal article or strict-relevance preprint; non-evaluated technical designs excluded"
+    },
+    {
+      "topicId": "ai-wellbeing",
+      "platform": "Publisher sites, indexes, arXiv, SSRN, NBER",
+      "query": "workplace generative AI employee wellbeing job satisfaction work engagement technostress burnout meaningful work autonomy productivity pressure",
+      "timeRange": "verified through 2026-12-11",
+      "purpose": "Workplace-AI screening",
+      "status": "no unused qualifying formal article or strict-relevance preprint; adoption-only records excluded"
+    }
+  ],
+  "periodicalChecks": [
+    {
+      "platform": "Oxford Academic official issue page",
+      "query": "Journal of Communication current complete issue",
+      "timeRange": "checked 2026-12-11",
+      "purpose": "Complete communication-top-journal issue",
+      "status": "Volume 76 Issue 6 remains current and complete with one Presidential Address, four Original Articles, one Forum contribution, and front matter; all substantive items retain English summaries"
+    },
+    {
+      "platform": "Science official journal records and recent issue index",
+      "query": "Science latest social-science research",
+      "timeRange": "checked 2026-12-11",
+      "purpose": "General top-journal rotation",
+      "status": "no unused qualifying social-science original research, review, or data paper"
+    }
+  ],
+  "verificationLog": [
+    {
+      "title": "Journal of Communication, Volume 76, Issue 6, December 2026",
+      "identity": "official issue",
+      "status": "complete issue reverified",
+      "source": "https://academic.oup.com/joc/issue/76/6"
+    },
+    {
+      "title": "Science current and recent records",
+      "identity": "official journal rotation",
+      "status": "checked; no qualifying unused candidate",
+      "source": "https://www.science.org/journal/science"
+    }
+  ],
+  "searchNote": "Strict vacancies were preserved instead of adding lower-relevance or repeated papers. Journal of Communication Volume 76 Issue 6 was rechecked on Oxford Academic and retains English summaries for every substantive entry. The Friday weekly review is based only on papers published in the site's 2026-12-05 through 2026-12-11 archive.",
+  "shortfallReason": "Both dissertation slots, both IShowSpeed slots, both X-translation slots, both workplace-AI formal slots, all four preprint slots, and the Science slot remain vacant after strict relevance, quality, publication-type, and permanent-history screening.",
+  "groups": [
+    {
+      "id": "ishow-speed",
+      "label": "甲亢哥访华",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused SSCI/SCIE article directly tested IShowSpeed or a foreign influencer's China visit against fan attitude change, national image, or mediated intergroup contact. No lower-relevance substitute was used."
+    },
+    {
+      "id": "x-translation",
+      "label": "X自动翻译",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused peer-reviewed article directly tested X's built-in automatic translation and cross-language replies, reposts, interaction depth, or relationship formation. Translation-system design and machine-translation quality papers were excluded."
+    },
+    {
+      "id": "ai-wellbeing",
+      "label": "使用AI提升还是降低幸福感",
+      "target": 2,
+      "sortBy": "relevance-quality-date",
+      "papers": [],
+      "shortfallReason": "No unused direct workplace generative-AI journal article with verified Web of Science edition, JCR quartile, and an employee well-being outcome passed screening today. Adoption-only and technical-design studies were excluded; previously registered direct studies were not repeated."
+    },
+    {
+      "id": "preprints",
+      "label": "Preprints · arXiv / SSRN / NBER",
+      "target": 4,
+      "sortBy": "topic-publication-date-desc",
+      "papers": [],
+      "shortfallReason": "No unused strict-relevance arXiv, SSRN, or NBER manuscript was found for any of the four topics. Newer workplace-AI records focused on adoption or task inventories rather than well-being, and cross-language system designs reported no interaction-outcome study; previously recommended manuscripts were not repeated."
+    },
+    {
+      "id": "communication-issue",
+      "label": "传播学顶刊推荐",
+      "target": 0,
+      "sortBy": "issue",
+      "unit": "issue",
+      "collection": {
+        "journalId": "joc",
+        "journalName": "Journal of Communication",
+        "kind": "issue",
+        "title": "Volume 76, Issue 6, December 2026",
+        "url": "https://academic.oup.com/joc/issue/76/6",
+        "checkedAt": "2026-12-11",
+        "complete": true,
+        "toc": [
+          {
+            "title": "Academic freedom: defending a public good",
+            "url": "https://doi.org/10.1093/joc/jqag017",
+            "articleType": "Presidential Address",
+            "status": "previously-recommended",
+            "abstractEn": "A survey of 546 International Communication Association members documents restrictions on academic freedom and occupational intimidation. Most respondents reported work-related hostility or intimidation, often through social media and personal insults, and nearly half reported changing teaching, research, or public expression. The address argues for institutional advocacy and collective protection of academic freedom as a public good.",
+            "abstractSource": "https://academic.oup.com/joc/issue/76/6",
+            "recommendedDate": "2026-11-20",
+            "reviewUrl": "?date=2026-11-20"
+          },
+          {
+            "title": "Loneliness and the local news environment",
+            "url": "https://doi.org/10.1093/joc/jqag016",
+            "articleType": "Original Article",
+            "status": "previously-recommended",
+            "abstractEn": "The article connects individual loneliness with characteristics of local news environments. It tests whether access to and engagement with community information correspond to social connectedness while accounting for individual and contextual differences.",
+            "abstractSource": "https://academic.oup.com/joc/issue/76/6",
+            "recommendedDate": "2026-11-20",
+            "reviewUrl": "?date=2026-11-20"
+          },
+          {
+            "title": "Do good chat groups make good neighbors? Continuity and change of norms in neighbor relations under digital co-presence",
+            "url": "https://doi.org/10.1093/joc/jqag013",
+            "articleType": "Original Article",
+            "status": "previously-recommended",
+            "abstractEn": "The study examines neighborhood chat groups as spaces of digital co-presence. It shows how existing norms of neighborliness persist, shift, or become contested when coordination, support, surveillance, and conflict are moved into persistent group communication.",
+            "abstractSource": "https://academic.oup.com/joc/issue/76/6",
+            "recommendedDate": "2026-11-20",
+            "reviewUrl": "?date=2026-11-20"
+          },
+          {
+            "title": "Looking good, fitting in: co-trajectories of appearance- and friendship-related identity distress and positive online self-presentation in adolescence",
+            "url": "https://doi.org/10.1093/joc/jqag015",
+            "articleType": "Original Article",
+            "status": "previously-recommended",
+            "abstractEn": "Longitudinal data trace how appearance-related and friendship-related identity distress develop alongside positive online self-presentation during adolescence. The study identifies linked trajectories and clarifies which patterns of self-presentation coincide with greater or lower identity strain.",
+            "abstractSource": "https://academic.oup.com/joc/issue/76/6",
+            "recommendedDate": "2026-11-20",
+            "reviewUrl": "?date=2026-11-20"
+          },
+          {
+            "title": "Rejection of cross-cutting news depends on content, sources, and cultural contexts: evidence from online trace data",
+            "url": "https://doi.org/10.1093/joc/jqag014",
+            "articleType": "Original Article",
+            "status": "previously-recommended",
+            "abstractEn": "Online trace data across cultural settings are used to examine when audiences reject politically cross-cutting news. The results show that avoidance cannot be reduced to ideological disagreement alone because content, source cues, and national context jointly shape exposure and rejection.",
+            "abstractSource": "https://academic.oup.com/joc/issue/76/6",
+            "recommendedDate": "2026-11-20",
+            "reviewUrl": "?date=2026-11-20"
+          },
+          {
+            "title": "Pleading for journalism",
+            "url": "https://doi.org/10.1093/joc/jqag019",
+            "articleType": "Forum",
+            "status": "non-research",
+            "abstractEn": "Forum contribution; the publisher provides an extract rather than a research abstract.",
+            "abstractSource": "https://academic.oup.com/joc/issue/76/6"
+          },
+          {
+            "title": "Front Matter",
+            "url": "https://academic.oup.com/joc/issue/76/6",
+            "articleType": "Front Matter",
+            "status": "non-research",
+            "abstractEn": "Non-research front matter; no research abstract is applicable.",
+            "abstractSource": "https://academic.oup.com/joc/issue/76/6"
+          }
+        ],
+        "scopeNote": "Oxford Academic still identifies Volume 76 Issue 6 as the current complete issue. The issue contains one Presidential Address, four Original Articles, one Forum contribution, and front matter; all substantive entries retain English summaries and prior recommendation links."
+      },
+      "papers": []
+    },
+    {
+      "id": "general-science",
+      "label": "综合顶刊推荐",
+      "target": 1,
+      "sortBy": "publicationDate",
+      "rotationJournalId": "science",
+      "selectedJournalId": "science",
+      "papers": [],
+      "shortfallReason": "Science's current and recent records did not yield an unused qualifying social-science original research article, research review, or social-science data paper. News, features, editorials, and pure natural-science items were excluded."
+    }
+  ],
+  "coreTracking": [],
+  "coreTrackingNote": "No owner-submitted core-paper request is present in core-papers.json.",
+  "dissertation": {
+    "title": "从被看见到被接收",
+    "timeRange": "New and high-relevance research verified through 2026-12-11",
+    "selectionNote": "No unused direct formal article passed both the dissertation relevance threshold and permanent-history check today.",
+    "historyCoverage": "Checked the public index and permanent recommendation registry after the 2026-11-17 reset; inaccessible private notes remain outside this coverage.",
+    "selectedPapers": [],
+    "papers": [],
+    "topPapers": [],
+    "shortfallReason": "Both formal dissertation slots remain vacant after strict relevance and permanent-history deduplication."
+  },
+  "weeklyReview": {
+    "weekStart": "2026-12-05",
+    "weekEnd": "2026-12-11",
+    "topPapers": [
+      {
+        "title": "Stress and self-efficacy under artificial intelligence disruption: A mixed-methods study on the usage of artificial intelligence among Finnish workers",
+        "url": "https://doi.org/10.1177/14614448261488700",
+        "reason": "The week's strongest direct formal evidence on how workplace AI disruption relates to stress and self-efficacy, useful for separating strain from efficacy mechanisms."
+      },
+      {
+        "title": "High Reach and Moderate Dissemination: The Reception of Ne Zha 2 and Identity Negotiation Among Chinese-New Zealand Children Under Cultural Adaptation Pressures",
+        "url": "https://doi.org/10.3389/fpsyg.2026.1897590",
+        "reason": "The clearest dissertation-facing study this week because it directly concerns overseas reception of a Chinese myth-derived character and distinguishes reach from further dissemination."
+      },
+      {
+        "title": "Generative AI-driven uncertainty and employee AI use anxiety: a three-wave study",
+        "url": "https://doi.org/10.3389/fpsyt.2026.1984684",
+        "reason": "A three-wave employee study connects GenAI-driven uncertainty to later AI-use anxiety through technology complexity and insecurity, providing a temporally ordered workplace strain model."
+      }
+    ],
+    "designImplications": "For the dissertation, measure exposure or comprehension separately from liking, character identification, identity negotiation, and dissemination intention. For workplace AI, distinguish stress, AI-use anxiety, self-efficacy, technology complexity, technology insecurity, meaningful work, and burnout rather than collapsing them into a single well-being score. For the influencer and translation ideas, retain vacancies until exposure-specific or platform-feature-specific outcomes become available.",
+    "literatureUses": "The Ne Zha 2 study belongs in the overseas reception and cultural-adaptation section. The Finnish worker study supports the stress and self-efficacy mechanism subsection. The three-wave GenAI study supports a transactional-stress account and motivates temporal separation of uncertainty, mediators, and employee outcomes.",
+    "openQuestions": "Direct causal evidence is still missing for IShowSpeed's China visits changing foreign fan attitudes and for X's built-in translation changing cross-language replies, reposts, interaction depth, or relationship formation. The dissertation also still needs clean tests of whether value congruence predicts character reception beyond cultural proximity and moral evaluation."
+  }
+}

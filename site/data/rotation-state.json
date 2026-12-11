@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "communication": {
     "joc": {
-      "lastAttemptAt": "2026-12-04",
-      "lastCheckedAt": "2026-12-04",
+      "lastAttemptAt": "2026-12-11",
+      "lastCheckedAt": "2026-12-11",
       "status": "completed",
-      "lastCompletedAt": "2026-12-04",
+      "lastCompletedAt": "2026-12-11",
       "onlineSnapshots": [
         {
           "checkedAt": "2026-10-16",
@@ -182,7 +182,15 @@
           ]
         }
       ],
-      "reason": "Official Volume 76 Issue 6 reconciled as one Presidential Address, four Original Articles, one Forum item, and front matter; substantive articles retain English summaries and prior links."
+      "reason": "Oxford Academic still identifies Volume 76 Issue 6 as the current complete issue; all substantive entries retain English summaries and prior recommendation links.",
+      "issues": [
+        {
+          "checkedAt": "2026-12-11",
+          "url": "https://academic.oup.com/joc/issue/76/6",
+          "title": "Volume 76, Issue 6, December 2026",
+          "complete": true
+        }
+      ]
     },
     "hcr": {
       "lastCheckedAt": "2026-12-05",
@@ -875,11 +883,11 @@
       "lastRecommendedPublicationDate": "2026-11-11"
     },
     "science": {
-      "lastAttemptAt": "2026-12-05",
-      "status": "no-new",
-      "reason": "Science latest issue and First Release records did not yield an unused qualifying social-science original research article or review.",
+      "lastAttemptAt": "2026-12-11",
+      "status": "checked-no-new",
+      "reason": "Science current and recent records did not yield an unused qualifying social-science original research article, research review, or data paper.",
       "lastCompletedAt": null,
-      "lastCheckedAt": "2026-12-05"
+      "lastCheckedAt": "2026-12-11"
     },
     "science-advances": {
       "lastAttemptAt": "2026-12-06",
